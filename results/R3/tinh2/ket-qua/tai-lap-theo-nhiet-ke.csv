@@ -1,0 +1,71 @@
+bang,cot_cua_bai,nhiet_ke_bang_tinh,pham_vi,n_o_so_duoc,chenh_trung_binh_co_dau_C,chenh_tuyet_doi_trung_binh_C,chenh_lon_nhat_C,mau_chenh_lon_nhat,so_o_khop_lam_tron_le_0.1,so_o_lech_duoi_1,so_o_lech_1_den_5,so_o_lech_tren_5,so_o_trong_khoang,so_o_ngoai_khoang
+Bảng 3,quartz_C,Quartz conductive (Report!F),cả 24 mẫu,17,0.9918,0.9918,2.6243,M31,1,8,9,0,,
+Bảng 3,quartz_C,Quartz conductive (Report!F),bỏ mẫu loại theo cân bằng điện tích,10,1.1637,1.1637,2.6243,M31,1,4,6,0,,
+Bảng 3,quartz_C,Quartz adiabatic (Report!G),cả 24 mẫu,17,-3.5641,3.5641,7.6594,M13,0,0,14,3,,
+Bảng 3,quartz_C,Quartz adiabatic (Report!G),bỏ mẫu loại theo cân bằng điện tích,10,-4.2661,4.2661,7.6594,M13,0,0,7,3,,
+Bảng 3,chalc_C,Chalcedony conductive (Report!E),cả 24 mẫu,17,1.0979,1.0979,2.8807,M31,1,8,9,0,,
+Bảng 3,chalc_C,Chalcedony conductive (Report!E),bỏ mẫu loại theo cân bằng điện tích,10,1.2944,1.2944,2.8807,M31,1,4,6,0,,
+Bảng 3,Na_K_C,Na/K Fournier 1979 (Report!P),cả 24 mẫu,24,32.5219,32.5219,47.3290,M08,0,0,0,24,,
+Bảng 3,Na_K_C,Na/K Fournier 1979 (Report!P),bỏ mẫu loại theo cân bằng điện tích,11,31.9257,31.9257,36.1510,M20,0,0,0,11,,
+Bảng 3,Na_K_C,Na/K Truesdell 1976 (Report!Q),cả 24 mẫu,24,-9.7600,10.0344,11.9683,M09,0,0,1,23,,
+Bảng 3,Na_K_C,Na/K Truesdell 1976 (Report!Q),bỏ mẫu loại theo cân bằng điện tích,11,-10.0804,10.0804,11.7220,M13,0,0,0,11,,
+Bảng 3,Na_K_C,Na/K Giggenbach 1988 (Report!R),cả 24 mẫu,24,51.4312,51.4312,66.7484,M08,0,0,0,24,,
+Bảng 3,Na_K_C,Na/K Giggenbach 1988 (Report!R),bỏ mẫu loại theo cân bằng điện tích,11,50.7549,50.7549,56.0157,M20,0,0,0,11,,
+Bảng 3,Na_K_C,Na/K Tonani 1980 (Report!S),cả 24 mẫu,24,16.8234,16.8234,28.4991,M08,0,0,0,24,,
+Bảng 3,Na_K_C,Na/K Tonani 1980 (Report!S),bỏ mẫu loại theo cân bằng điện tích,11,16.7214,16.7214,19.7197,M13,0,0,0,11,,
+Bảng 3,Na_K_C,Na/K Nieva & Nieva 1987 (Report!T),cả 24 mẫu,24,20.7486,20.7486,35.8074,M08,0,0,0,24,,
+Bảng 3,Na_K_C,Na/K Nieva & Nieva 1987 (Report!T),bỏ mẫu loại theo cân bằng điện tích,11,20.1122,20.1122,24.9017,M20,0,0,0,11,,
+Bảng 3,Na_K_C,Na/K Arnorsson 1983 (Report!U),cả 24 mẫu,24,0.8922,1.6469,14.3605,M08,0,12,11,1,,
+Bảng 3,Na_K_C,Na/K Arnorsson 1983 (Report!U),bỏ mẫu loại theo cân bằng điện tích,11,0.5065,1.2766,3.0086,M33,0,5,6,0,,
+Bảng 5,NaKMg_Na_K_C,Na/K Fournier 1979 (Report!P),cả 24 mẫu,21,,9.0769,29.2490,M20,,,,,6,15
+Bảng 5,NaKMg_Na_K_C,Na/K Fournier 1979 (Report!P),bỏ mẫu loại theo cân bằng điện tích,10,,9.8772,29.2490,M20,,,,,3,7
+Bảng 5,NaKMg_Na_K_C,Na/K Fournier 1979 (Report!P),cả 24 mẫu,3,-37.5842,37.7749,67.9506,M12,0,1,0,2,,
+Bảng 5,NaKMg_Na_K_C,Na/K Fournier 1979 (Report!P),bỏ mẫu loại theo cân bằng điện tích,1,0.2861,0.2861,0.2861,M13,0,1,0,0,,
+Bảng 5,NaKMg_Na_K_C,Na/K Truesdell 1976 (Report!Q),cả 24 mẫu,21,,48.9623,74.7707,M20,,,,,0,21
+Bảng 5,NaKMg_Na_K_C,Na/K Truesdell 1976 (Report!Q),bỏ mẫu loại theo cân bằng điện tích,10,,51.1863,74.7707,M20,,,,,0,10
+Bảng 5,NaKMg_Na_K_C,Na/K Truesdell 1976 (Report!Q),cả 24 mẫu,3,-79.5772,79.5772,112.0248,M12,0,0,0,3,,
+Bảng 5,NaKMg_Na_K_C,Na/K Truesdell 1976 (Report!Q),bỏ mẫu loại theo cân bằng điện tích,1,-35.4220,35.4220,35.4220,M13,0,0,0,1,,
+Bảng 5,NaKMg_Na_K_C,Na/K Giggenbach 1988 (Report!R),cả 24 mẫu,21,,0.5024,9.3843,M20,,,,,19,2
+Bảng 5,NaKMg_Na_K_C,Na/K Giggenbach 1988 (Report!R),bỏ mẫu loại theo cân bằng điện tích,10,,0.9384,9.3843,M20,,,,,9,1
+Bảng 5,NaKMg_Na_K_C,Na/K Giggenbach 1988 (Report!R),cả 24 mẫu,3,-18.7414,30.2841,48.5199,M12,0,0,0,3,,
+Bảng 5,NaKMg_Na_K_C,Na/K Giggenbach 1988 (Report!R),bỏ mẫu loại theo cân bằng điện tích,1,17.3140,17.3140,17.3140,M13,0,0,0,1,,
+Bảng 5,NaKMg_Na_K_C,Na/K Tonani 1980 (Report!S),cả 24 mẫu,21,,23.3663,50.9179,M20,,,,,2,19
+Bảng 5,NaKMg_Na_K_C,Na/K Tonani 1980 (Report!S),bỏ mẫu loại theo cân bằng điện tích,10,,24.8485,50.9179,M20,,,,,0,10
+Bảng 5,NaKMg_Na_K_C,Na/K Tonani 1980 (Report!S),cả 24 mẫu,3,-52.9753,52.9753,86.8521,M12,0,0,1,2,,
+Bảng 5,NaKMg_Na_K_C,Na/K Tonani 1980 (Report!S),bỏ mẫu loại theo cân bằng điện tích,1,-3.9803,3.9803,3.9803,M13,0,0,1,0,,
+Bảng 5,NaKMg_Na_K_C,Na/K Nieva & Nieva 1987 (Report!T),cả 24 mẫu,21,,19.0094,40.4983,M20,,,,,2,19
+Bảng 5,NaKMg_Na_K_C,Na/K Nieva & Nieva 1987 (Report!T),bỏ mẫu loại theo cân bằng điện tích,10,,20.2832,40.4983,M20,,,,,0,10
+Bảng 5,NaKMg_Na_K_C,Na/K Nieva & Nieva 1987 (Report!T),cả 24 mẫu,3,-49.3327,49.3327,79.4657,M12,0,0,0,3,,
+Bảng 5,NaKMg_Na_K_C,Na/K Nieva & Nieva 1987 (Report!T),bỏ mẫu loại theo cân bằng điện tích,1,-12.3335,12.3335,12.3335,M13,0,0,0,1,,
+Bảng 5,NaKMg_Na_K_C,Na/K Arnorsson 1983 (Report!U),cả 24 mẫu,21,,38.2974,63.3690,M20,,,,,0,21
+Bảng 5,NaKMg_Na_K_C,Na/K Arnorsson 1983 (Report!U),bỏ mẫu loại theo cân bằng điện tích,10,,40.4469,63.3690,M20,,,,,0,10
+Bảng 5,NaKMg_Na_K_C,Na/K Arnorsson 1983 (Report!U),cả 24 mẫu,3,-69.0144,69.0144,100.9487,M12,0,0,0,3,,
+Bảng 5,NaKMg_Na_K_C,Na/K Arnorsson 1983 (Report!U),bỏ mẫu loại theo cân bằng điện tích,1,-26.3597,26.3597,26.3597,M13,0,0,0,1,,
+Bảng 5,NaKMg_K_Mg_C,K/Mg Giggenbach 1986 (Report!V),cả 24 mẫu,24,17.5797,19.5925,50.4083,M04,0,1,4,19,,
+Bảng 5,NaKMg_K_Mg_C,K/Mg Giggenbach 1986 (Report!V),bỏ mẫu loại theo cân bằng điện tích,11,12.3292,12.3985,32.3791,M11,0,1,3,7,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Fournier 1979)",cả 24 mẫu,24,18.5509,18.5509,47.3290,M08,0,0,0,24,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Fournier 1979)",bỏ mẫu loại theo cân bằng điện tích,11,14.0108,14.0108,32.5962,M06,0,0,0,11,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Truesdell 1976)",cả 24 mẫu,24,-3.9131,4.4697,11.0072,M04,0,1,17,6,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Truesdell 1976)",bỏ mẫu loại theo cân bằng điện tích,11,-2.4954,2.9975,8.7217,M06,0,0,10,1,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Giggenbach 1988)",cả 24 mẫu,24,28.5735,28.5735,66.7484,M08,0,0,0,24,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Giggenbach 1988)",bỏ mẫu loại theo cân bằng điện tích,11,21.4158,21.4158,51.2174,M06,0,0,0,11,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Tonani 1980)",cả 24 mẫu,24,10.0069,10.0069,28.4991,M08,0,0,1,23,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Tonani 1980)",bỏ mẫu loại theo cân bằng điện tích,11,8.1011,8.1011,18.7103,M06,0,0,0,11,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Nieva & Nieva 1987)",cả 24 mẫu,24,12.3565,12.3565,35.8074,M08,0,0,0,24,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Nieva & Nieva 1987)",bỏ mẫu loại theo cân bằng điện tích,11,9.3493,9.3493,20.6553,M06,0,0,0,11,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Arnorsson 1983)",cả 24 mẫu,24,1.7447,1.7937,14.3605,M08,1,13,9,2,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz conductive, Chalcedony conductive, Na/K Arnorsson 1983)",bỏ mẫu loại theo cân bằng điện tích,11,1.6659,1.6659,5.7824,M13,0,4,6,1,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Fournier 1979)",cả 24 mẫu,24,17.4752,17.4752,47.3290,M08,0,0,0,24,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Fournier 1979)",bỏ mẫu loại theo cân bằng điện tích,11,12.3654,12.3654,32.5962,M06,0,0,0,11,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Truesdell 1976)",cả 24 mẫu,24,-4.9888,5.2799,11.0072,M04,0,2,15,7,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Truesdell 1976)",bỏ mẫu loại theo cân bằng điện tích,11,-4.1408,4.1772,8.7217,M06,0,1,8,2,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Giggenbach 1988)",cả 24 mẫu,24,27.4978,27.4978,66.7484,M08,0,0,0,24,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Giggenbach 1988)",bỏ mẫu loại theo cân bằng điện tích,11,19.7704,19.7704,51.2174,M06,0,0,0,11,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Tonani 1980)",cả 24 mẫu,24,8.9312,8.9312,28.4991,M08,0,0,12,12,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Tonani 1980)",bỏ mẫu loại theo cân bằng điện tích,11,6.4557,6.4557,18.7103,M06,0,0,7,4,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Nieva & Nieva 1987)",cả 24 mẫu,24,11.2808,11.2808,35.8074,M08,0,0,2,22,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Nieva & Nieva 1987)",bỏ mẫu loại theo cân bằng điện tích,11,7.7039,7.7039,20.6553,M06,0,0,1,10,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Arnorsson 1983)",cả 24 mẫu,24,0.6690,1.4584,14.3605,M08,2,14,9,1,,
+Bảng 5,average_geothermometer_C,"trung bình(Quartz adiabatic, Chalcedony conductive, Na/K Arnorsson 1983)",bỏ mẫu loại theo cân bằng điện tích,11,0.0205,0.9940,3.2214,M13,1,6,5,0,,
+Bảng 5,average_geothermometer_C,tham chiếu: trung bình các số in ở Bảng 3 (số của bài),cả 24 mẫu,24,0.4375,0.4458,6.6333,M13,21,22,1,1,,
+Bảng 5,average_geothermometer_C,tham chiếu: trung bình các số in ở Bảng 3 (số của bài),bỏ mẫu loại theo cân bằng điện tích,11,0.6485,0.6485,6.6333,M13,9,10,0,1,,

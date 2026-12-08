@@ -1,0 +1,1266 @@
+G(~od1lmic:u t1/ ((J:t'nochimica Acta Vol. 52, pp. 2749-2765                                                                            0016-7037188/$3.00 + .00
+C'opyrigr.t © 1938 Pergamon Press plc. Printed in U.S.A.
+
+
+
+
+                       Geothermal solute equilibria. Derivation of Na-K-Mg-Ca geoindicators
+                                                                        WERNER F. G!GGENBACH
+                                                               Chemistry Division, DSIR, Petone, New Zealand
+
+                                              (Received December 14, 1987; accepted in revised form September I, 1988)
+
+                Abstract-Relative Na, K, Mg, and Ca contents of thermal waters in full equilibrium with a thermodynamically stable
+                mineral system derived through isochemical recrystallisation of an average crustal rock are, at a given temperature and
+                salinity, uniquely fixed. Together with the compositions of waters resulting from isochemical rock dissolution, they
+                provide valuable references for the assessment of the degree of attainment of fluid-rock equilibrium. In geothermal
+                systems, the pair K-Na reaches its equilibrium contents as governed by
+                                                                    Lkn =log (cy.JcN,)   = 1.75   (1390/T)
+                 most slowly (c1 in mg/kg, Tin K). The quotient c'-KicMg adjusts much faster and to low temperatures (< IOO"C) according
+                 to
+                                                                   Lkm =log (cfJcM,) = 14.0- (4410/T).
+
+                 The system K-Ca is sensitive to variations in[co, with
+                                                                     Lkc   log (d!K.fcc.) "' log[co. + 3.0.
+                 These subsystems are combined to obtain graphical techniques for the evaluation of deep temperatures and COrpartial
+                 pressures by use ofNa, K, Mg and Ca contents of geothermal water discharges.
+
+                                 INTRODUCTION                                               fluids through intermediate to acid crustal rocks (GJGGEN-
+                                                                                            BACH, 1984), four major alteration processes and associated
+IN DYNAMIC HYDROTHERMAL alteration systems overall fluid-
+                                                                                            environments were identified:
+rock equilibrium is rarely attained and the fluids sampled
+are likely to have reached some complex steady-state com-                                      1. Potassium metasomatism accompanied by silicification
+position ref1ecting the combined effects of initial fluid com-                              in major upflow zones.
+position, the kinetics of primary mineral dissolution and sec-                                 2. Hydrogen metasomatism caused by the attack of COl
+ondary mineral deposition at changing temperatures and                                      on Ca-aluminium silicates leading to the formation of calcite
+pressures, in addition to vapor loss, dilution and mixing with                              and At-enriched, argillic to phyllic alteration assemblages
+fluids of different origin. Irt the midst of all these complexities                         principally over parts of the hydrothermal system subject to
+two limiting processes controlling the chemistry of thermal                                 rapid conductive cooling or dilution adjacent to major uptlow
+fluids may be distinguished: The first of the!>e more or less                               zones.
+hypothetical processes corresponds to isochemical dissolution                                  3. Sodium, magnesium, calcium metasomatism associated
+of the rock material in contact with the rising fluid; the other                            with descending and heating solutions and, therefore, affecting
+to eventual equilibration of the fluid with the thermodynam-                                rock over the meteoric recharge zones at the periphery of a
+ically stable alteration assemblage resulting from isochemical                              hydrothermal system.
+recrystallisation of the primary rock at a given temperature                                   4. Isochemical recrystallisation and hydration over close
+and pressure, a process likely to come to completion onJy in                                to stagnant parts of a hydrothermal system.
+stagnant systems of infinite age (GIGGENBACH, !984). The
+                                                                                            In conjunction with findings on active volcanoes (GIGGEN-
+chemical composition of fluids and minerals resulting from
+                                                                                            BACH, 1975a, 1987), a fifth alteration process, likely to prevail
+both these reference processes, however, are accessible to rig-
+                                                                                            over the deep magmatic to hydrothermal transition zones of
+orous evaluation.
+                                                                                            a hydrothermal system with close volcanic-magmatic asso-
+   By exploiting differences in the thermodynamic properties
+                                                                                            ciations, may be defined. It consists of the attack of strong
+and relative abundances of the four major cations encoun-
+                                                                                            acids (HCI, H 2S0 4 , HF) formed through absorption of mag-
+tered in crustal rocks and geothermal waters, Na, K, Mg and
+                                                                                            matic gases into deeply circulating groundwater and leads to
+Ca, an attempt is made to derive gooindicators allowing water-
+                                                                                            wholesale rock destruction, advanced argillic alteration and
+rock equilibration conditions and the position of a given water
+                                                                                            silicification.
+sample with respect to the above two limiting states to be
+                                                                                               The alteration patterns thus delineated may be used to
+evaluated.
+                                                                                            construct a revised and more detailed version of an earlier
+                                                                                            schematic diagram (GJGGENBACH, 1981) depicting the theo-
+POTENTIAL PROCESSES AFFECTING THE CHEMICAL                                                  retical distribution of alteration zones in a hydrothermal sys-
+  COMPOSITION OF THERMAL WATERS DURING
+    THEIR MOVEMENT THROUGH THE CRUST                                                        tem as shown in Fig. 1. Again the top of the degassing magma
+                                                                                            is placed at an arbitrary but reasonable depth of 8 km, iso-
+  In an earlier investigation into mass transfer processes in                               therms were drawn by assuming uniform and isotropic per-
+hydrothermal systems involving the rise of initially magmatic                               meability conditions and a geothermal gradient of 50' /km
+                                                                                     2749
+2750                                                       W. F. Giggenbach
+
+                                                                      HENLEY and MCNABB (1978), BRIMHALL and GHIORSO
+                                                                      (1983) and EUGSTER (1985). Fossil manifestations of such
+                                                                      highly acid alteration environments are characterised by si-
+                                                                      licification and advanced argillic alteration (SILLITOE, 1973)
+                                                                      or even complete cation leaching as at the volcanic hosted
+                                                                      precious metal deposits at Summitville, Colorado (STOFFRE-
+                                                                      GEN, 1985) or Temora, New South Wales (THOMPSON et al.,
+                                                                      1986). The physical processes likely to accompany gas release
+                                                                      from a solidifying magma body have been discussed by
+                                                                      CA THLES (1977) and BURNHAM (1979).
+                                                                          With regard to the chemistry of the rising fluids, the major
+                                                                      e !fects of their passing through the zone of primary neutral-
+                                                                      isation may be assumed to consist of the addition ofNa, K,
+                                                                      Mg and Cain proportions close to those of the original rock
+                                                                      and the conversion of much of the magmatic sulfur, initially
+                                                                      in the form of so2 and H2S, to pyrite at deep (GIGGENBACH,
+                                                                      1977; BRIMHALL, 1983), or alunite and anhydrite at shallower
+                                                                      levels (GIGGENBACH, l975b; KRUPP and SEWARD, 1987).
+                                                                          The fluids emerging from the zone of primary neutralis-
+                                                                      ation are assumed to resemble closely those produced from
+                                                                      deep wells in active geothermal systems. These close to neutral
+                                                                      NaCl-KCl-brines still contain much of the originally mag-
+   FIG. I. Schematic cross-section of a hydrothermal system with
+                                                                      matic C0 2 and some of the magmatic sulfur in the form of
+close volcanic-magmatic associations.                                 H 2S. Their very low magnesium and calcium contents point
+                                                                      to early redeposition, possibly, still within the primary neu-
+                                                                      tralisation zones, in the form of Mg- and Ca-rich alteration
+outside the thermal system. There, and within the upflow              products such as amphiboles, biotite, chlorite, anhydrite and
+zones, fluid pressures were assumed to correspond to the hy-          fluorite.
+drostatic pressure of cold water, the temperature/depth dis-              The major processes affecting the geothermal fluids proper
+tribution is that of C0 2- water mixtures in "full equilibrium"       during their further rise to the surface are minor hydrogen
+with K-mica, K-feldspar, chalcedony, calcite and the ther-            metasomatism, due to secondary neutralisation of C02 , and
+modynamically stable Ca-aluminium silicate (GIGGENBACH,               potassium metasomatism. The very slow drop in temperature
+ 1984 ). The model of a hydrothermal alteration system thus           over the deeper central parts of the major fluid upflow zones
+obtained corresponds closely to that derived by LOWELL and            is also conducive to isochemical internal re-equilibration of
+GUILBERT ( 1970) on the basis of the lateral and vertical zoning      the rock components and therefore to the attainment of full
+of alteration in a wide range ofprophyry ore deposits. Within         fluid-rock equilibrium (GIGGENBACH, 1984).
+the present context, it is used to delineate the processes likely         On approaching the surface or the margins of the major
+to affect the chemical composition of hydrothermal fluids             upflow zones, temperature gradients become much steeper
+during their rise to the surface.                                     leading to a rapid increase in the reactivity of C02 with respect
+    The composition of the fluids produced from the magma             to hydrogen metasomatism. Separation of an increasingly
+body at depth is not accessible to direct measurements. On            C0 2 rich vapor phase and its absorption in shallow ground-
+the basis of the compositions of high temperature gases re-           water also generates an environment of increased acid alter-
+leased from basaltic (G!GGENBACH and LE GUERN, 1976)                  ation and the production of waters high in bicarbonate; de-
+ and andesitic magmas (GIGGENBACH, 1987), they are likely             pending on the duration of water-rock interaction, the relative
+ to consist largely of water vapor containing between 20-40%          proportions of cations acquired by the waters in these mar-
+ b.w. C0 2, 5-10% b.w. total sulfur, predominantly in the form        ginal zones may again approach those of the unaltered rock.
+ of S02 at low pressures, but H 2S at higher pressures, and I         Superficial oxidation ofH 2S, especially in steam heated pools,
+to 2% b.w. of HCI (RosE el a/., 1986). These fluids remain            provides another source of acidity and an environment for
+ initially close to equilibrium with the rock. Because of the         intense rock leaching (SCHOEN eta/., 1974). The waters thus
+ rapid increase in the dissociation constants of H 2S04 and           produced are low in chloride, but high in sulfate (ELLIS and
+ HCI (RUAYA and SEWARD, 1987) with decreasing tempera-                MAHON, 1977).
+ture, absorption of these gases into deeply circulating                   Because of the dynamic nature of most hydrothermal al-
+groundwater and cooling leads to the formation of acid, highly        teration systems, the compositions of the waters present at
+ reactive solutions capable of virtually complete cation leach-       any stage then are likely to reflect the transition between two
+ing of the wall rock and the production of waters with chloride       limiting end member processes: from close to isochemical
+and sulfate as the major anions. The mineralogical conse-             dissolution of crustal rock in highly aggressive, acid fluids,
+quences of this "primary neutralisation" process were r1rst           to equilibration with the thermodynamically stable mineral
+ evaluated by HEMLEY and JONES (1964), the likely involve-            assemblage resulting from isochemical recrystallisation of
+ ment of magmatic fluids containing free HCI in the transport         such rock. In contrast to the intermediate waters, the com-
+ of ore metals was stressed among others by HOLLAND ( 1972),          positions of the waters produced by these end member pro-
+                                                          Geothermal solute equilibria                                                      2751
+
+cesses are. accessible   t?
+                        .rigorous evaluation. By comparing                 Temperatures for well discharges are those measured at depth for
+the chem1cal compos1t10ns of geothermal discharges with                    spring discharges actually measured surface temperatures are gi~en.
+these theoretical compositions, the relative importance of rock               Of the seven soda waters, only two, Radkersburg (RA) and Te
+                                                                           Aroha (TE) are actively depositing calcite at the surface. This obser-
+dissolution and equilibration in controlling the chemistry of              vation is in agreement with values of +0.8 for the saturation index
+thermal waters may be assessed.                                            log (Q/K) based on the quotient (aca'+aHco]/aw). The pHs reported
+                                                                           for all samples in Table 1 are those measured in the laboratory and,
+   I~ earli~r investigations into hydrothermal systems the re-distri-      therefore, may differ considerably from those at depth. The saturation
+bution of 10ns between water and rock was frequently ascribed to an        indices calculated by use of these pHs, therefore, are only valid at
+"ion exchange" process. Use of this term, however, should be reserved      room temperature for the sample as analysed. Because of the com-
+to the reversible exchange of ions in solution without destruction or      paratively shallow temperature dependence of the above equilibrium
+ch.ange of th~ structure of .the substrate. In hydrothermal systems,       quotient, the values obtained may still reflect the original state of
+this type of ton exchange IS restricted to the interaction of waters       calcite saturation of the waters. It is for all other soda and chloride
+with a limite~ ~an~e of suitabl~ d~y n:inerals. The by far predominant     spring samples with ±0.4 close to equilibrium with calcite, except
+processes fac1htatmg the re-dJstnbutJon of cations among solutions         for Lake Nyos (LN) which was found to be well undersaturated with
+and minerals are rock dissolution (CHou and WoLLAST, 1984; HoL-            respect to this mineral (GIGGENBACH, 1988).
+DREN and SPEYER, 1985) followed by solute transport and spatially             ln Fig. 2, the waters are classified in terms of relative Cl-, so;;-
+independent deposition of secondary phases (GOGUEL, 1983; SAVAGE           and HCO) contents. The set of samples covers the entire spectrum
+et at... 1987; ~CH~AMKE e/ a!., 1987; PEnT eta!., 1987). Also, the         of naturally occurring waters from virtually pure chloride waters,
+term JsochemJcal 1s preferred for processes involving the entire rock      over mixed chloride-sulfate waters to bicarbonate waters largely pro-
+phase, the term congruent is reserved for the dissolution and recrys-      duced from the soda springs.
+tallisation of individual minerals.
+                                                                              A presentation in terms of the major cations is shown in
+   Attainment of water-rock equilibrium depends to some
+                                                                           Fig. 3. By comparison with the compositions of waters pro"
+degree on the kinetics of individual mineral dissolution and
+                                                                           duced through isochemical dissolution of crustal rocks, such
+deposition reactions, but may to a first approximation be
+                                                                           as basalt (BA), granite (GR) and the average crust (AC)
+discussed in terms of the overall, steady-state rate of ad-
+                                                                           (TAYLOR, 1964) and the composition of waters expected for
+vancement of an alteration front with the amounts of rock
+                                                                           equilibrium with an isochemically recrystallised, thermody-
+components released during the dissolution stage being pro-
+                                                                           namically stable average crustal rock (GIGGENBACH, 1984 ),
+portional to those present in the original rock. The compo-
+                                                                           only the deep well discharges appear to achieve full water-
+sition of full equilibrium waters is likely to vary also with the
+                                                                           rock equilibrium. The acid waters and the soda springs occupy
+chemical and mineralogical composition of the original rock
+                                                                           positions suggesting varying degrees of approach to full equi-
+(BORISOV et a!., 1985). For the present purpose, the com-
+                                                                           librium at lower temperatures. Most neutral chloride waters
+position of waters in full equilibrium with intermediate to
+                                                                           appear to follow a common curved trend suggesting the tran-
+acid rocks is assumed to be determined only by temperature
+                                                                           sition from rock dissolution to rock equilibration to be a
+and salinity (ANORSSON eta!., 1983a; GIGGENBACH, 1984).
+                                                                           process more complex than simple end member mixing. A
+                                                                           more detailed evaluation of these rock-dissolution, rock-
+  CHEMICAL COMPOSITION OF THERMAL WATERS
+                                                                           equilibration processes requires the set of four cations to be
+   In order to simplify correlation of water compositions and              subdivided into several sub-sets such as Na-K, K-Mg, K-Ca.
+likely water-rock interaction environments, three well-char-
+acterised groups of waters were selected:                                    COMPARISON OF ANALYTICAL AND THEORETICAL
+                                                                                ACTIVITY QUOTIENTS INVOLVING Na-K-Mg
+   1. Highly acid chloride-sulfate waters likely to result from
+the absorption of magmatic gases in groundwater followed                      The first ionic solute geothermometer is based on early
+by close to isochemical dissolution of rock contacted. They                observations of a general decrease in Na/K ratios ofthennal
+are assumed to reflect conditions within the deep, primary                 waters with increasing temperature (WHITE, 1957; ELLIS and
+neutralisation zone.                                                       WILSON, 1960; ELLIS and MAHON, 1964). Initial calibration
+  2. Spring waters associated with copious discharges of C0 2              of this Na-K geothermometer (WHITE, 1965; ELLIS and MA-
+(soda springs) and likely to be representative of the waters               HON, 1967) led to relationships with quite shallow temper-
+with high C02 reactivities at the periphery of hydrothennal                ature dependences (Fig. 4 ), largely due to the inclusion of
+systems.                                                                   incompletely equilibrated spring waters. By taking into con-
+   3. Discharges from deep geothermal wells and from as-                   sideration experimental data on cation exchange between
+sociated neutral chloride springs. These waters are likely to              coexisting alkali feldspars (ORVILLE, 1963; HEMLEY, 1967),
+represent well-equilibrated fluids from the major upflow                   FOURNIER and TRUESDELL ( 1973) arrived at a revised cali-
+zones.                                                                     bration curve with a considerably steeper temperature de-
+                                                                           pendence. Two further curves proposed later on the basis of
+   The first three samples of the first group of Table l are obviously     findings by White and Ellis (TRUESDELL, 197 5) and on geo-
+volcanic waters, the White Island sample (WI) representing an emerald      thermal well discharges in Iceland (ARNORSSON eta/., 1983b)
+green water discharged from springs on the crater floor (GIGGENBAC!-1
+and GLASBY, 1977), that from Ruapehu Crater Lake (RU), a water             led to only minor modifications (1983A, Fig. 4).
+produced during an eruptive period (GIGGENBAC!-1, 1975b). The next            In 1979, Fournier provided a revised equation, now based
+three samples are likely to be volcanic waters generated at depth but      on Na and K contents of waters with well established thermal
+considerably diluted during their rise to the surface.                     histories, such as deep geothermal well discharges and oil
+   The second group comprises comparatively low temperature springs
+                                                                           field brines. The resulting correlation ( 1979) approaches very
+discharging copious amounts of free C0 2 (Soda Springs). The high
+chloride waters of the third group represent a wide range of deep          closely that calculated by use of recent thermodynamic data
+geothermal well discharges and associated neutral chloride springs.        on the stability ofNa- and K-feldspars (BOWERS eta!., 1984 ).
+2752                                                                                          W. F. Giggenbach
+
+                                                                                                            TA8L£ 1
+
+                                                    Chem.lcill                 af tt,ermal watet· di:ar:.har:'&~s.. seawater- and solutions e:at'
+                                                                  cam~t~at.Ltiun
+                                                                  10(lg of crustal racks in tkg of chloride water in mg/kg.
+
+                                                                            Symh.   t( "C)   pH      Na                 l!g        Co      Cl      504    HC03 ref.
+
+
+                                    Acid Springs
+
+                                    White Is land, N7.                      Wl       sa•     0.6    5910        835    3800       3150    38700 4870              a
+                                    KaWil ldjen, Indon.                     KJ       60"     0.6    1030       1020     680        770    21800 62400
+                                    Ht Ruapehu, NZ                          RU       38"     1.2    1120        170    1750       1380    13240 14700             a
+                                    1'aJ11agawa, Japan                      TA       98°     1.3      38         30      35         95     2070 2300
+                                    Guayaba I, C. Rica                       NV      64"     1. 9     56          2      48         99      684 2830
+                                    B. Ge-org inas, Gua tern.                zu      74"     2.0     134         32      26         72       15 1520
+
+                                    Soda Springs
+
+                                    Wt~itangJ,              ~z               WA      49"     7.3     285          24                17      364     49     202    a
+                                    Omapere, NZ                              NG      30"     6. 9     62           9     10         37       25     <1     295
+                                    GuJ den Spr. , NZ                        GS      45°     7. 0    224         20       7         11       51      8     570
+                                    Lake Nyos, cameroon                      LN      23"     5. 7     19          7      58         45        1     <1     724    a
+                                    Acqu~ Albul e, J:ah•                     ~A      22"     6. ~     13~        22      23~      1042      163   1410    JJO:l   d
+
+                                    Rarlt.~ :'Sblll'g, .:l,..Js t".l"ia              •2"     8. g   2215        182       <1         3      2G4    as a   4130
+                                    Ta Al·oha, NZ
+                                                                             'A
+                                                                             IE      '1'9"   8.1    2920         67           4             540   1260    60:!0   "
+                                                                                                                                                                  "
+                                    Geolher11al 'Wells, SprJngs
+
+                                    ~gawha          NG-9, r-;z               NG     230'     7. 7     893        79    0.110          1260          16     185    a
+                                    JLJbllee Poo 1. NZ     NG                        56'     7. 2     842        72    1.600          1180         174     393    a
+                                    h'.airakej, WK-66, NZ  WK                       240'     8. 5     995       142    0. 040    17   1675          30      <5
+                                    Champagne Pool, NZ     WK                        99'     8.0     1070       102    0. 400    26   1770          26      76
+                                    Eroadlands eR-11, NZ a~
+                                    Dhaki Pool, NZ         BR
+                                                                                    260'
+                                                                                     96'
+                                                                                             7. 4
+                                                                                             7.1
+                                                                                                      675
+                                                                                                      860
+                                                                                                                130
+                                                                                                                 82
+                                                                                                                       D. 011
+                                                                                                                       0. 100
+                                                                                                                                  1
+                                                                                                                                  3
+                                                                                                                                       964
+                                                                                                                                      1060
+                                                                                                                                                    41
+                                                                                                                                                   100
+                                                                                                                                                           376
+                                                                                                                                                           680
+                                                                                                                                                                  •b
+                                    :Mirava]les ](J,C Rica ~IV                      250'     7 .8    1750       216    0.110     59   2910          40      27
+                                    Sal. Bagaces, c Rica )IV                         74'     8.6     2063        85    6. 600    33   2700         ]02     739
+                                    Zunll ZQ-3, GlJ<J.tem.
+                                    Zlmil Spring
+                                                           zu
+                                                           zu
+                                                                                    295'
+                                                                                     95'
+                                                                                             8.1
+                                                                                             7.0
+                                                                                                      933
+                                                                                                      364
+                                                                                                                231
+                                                                                                                  32
+                                                                                                                       a. 012
+                                                                                                                           39
+                                                                                                                                 15
+                                                                                                                                 17
+                                                                                                                                      1810
+                                                                                                                                       172
+                                                                                                                                                    31
+                                                                                                                                                   234
+                                                                                                                                                            51
+                                                                                                                                                           635
+                                                                                                                                                                  •a
+                                    Cerru Prieto, Mexico CP                         280'     7.3     5600      1250    0. 270   333 10500           14      40    b
+                                    Spring N29, Mexica     CP                        80'     7.6     5120       664    4. 600   357   8790          31      65    b
+                                    Tangonan, Phll ipp.    TO                       sao•     7.0     3560      1090    0. 200   128   6780          16      12    b
+                                    Banati Spl"ing. Phil. TD                         9a•     8. 3    1990       210    0. 400    66   3400          14       7    b
+                                    :Wiore.re Spr jng. NZ                    MO      47•     7 .o    6690        Sol       79 2750 15670            <3      28
+                                    SaJtl)n Sea, Well, USA 55                       330"     5.2    38400     13400        10 22010 118400           4     140
+                                    Seawater               sw                         40     7. s   10780       390     1290    410 19340         27)0     140
+
+                                    R-ock soluUon::i
+
+                                    basalt                                                           1900       BOO      4500     6700    2A650
+                                    g1•ani te                                                       2600       3JOO       200     1900    11240
+                                    average crustal rock                     AC                     2-100      2100      2300     4200    19740
+
+                                    1·ers.          a -this "ork,             b- Hentey et ni.         (19134),        c- Ta~·lor (19Ei4)
+
+
+
+Another correlation (19830), showing an even steeper tem-                                                         (1979) and FOURNIER and POTTER (1979). Assuming equi-
+perature dependence was proposed by GIGGENBACH et a!.,                                                            librium Na/K-values to be approached from "below" (Fig.
+in 1983. It also is based on analytical data for a wide range                                                     4), the latter line was obtained by connecting data points
+of deep well discharges including those reported by FoURNIER                                                      representing maximum Na/K-ratios at a given temperature.
+                                                                                                                     [n addition w these empirical lines and the theoretical al-
+                                                                                                                  bite-K-feldspar boundary, three horizontal lines correspond-
+                                              Cl
+                                                                                                                  ing to the isochemical dissolution of an average basalt, an
+                                                                                                                  average granite and an average crustal rock of intermediate
+       O ocid waters                                                                                              to acid composition (TAYLOR, 1964) are shown in Fig. 4.
+       Q ~springs
+       0 reulrol ct:orde                                                                                          The triangular space thus delineated is assumed to cover the
+                                                                                                                  compositional range of waters affected to varying degrees by
+                                                                                                                  isochemical rock dissolution and partial or complete equil-
+                                                                                                                  ibration with a thermodynamically stable mineral assemblage
+                                                                                                                  including albite and K-feldspar. Data points were plotted by
+
+                  }i"
+                      'f'',, . . . . . . . . . . ,..."""'                                                         converting analytical concentrations c1 in mg/kg to activities
+                                                                                                                  a1 according to
+                ·l>                            y
+                It                              1
+                                                I
+                                                I
+                                                I
+                                                                                                                                                  a1 "' c1..Y1/1000 Af1         (I)
+                                                l                @
+                                             e  I
+
+                                                             soda 5prirqs    ®                                    where i'1 is the total or stoichiometric ion activity coefficient
+                                                                                                                  of the solute species i and M; its atomic weight. The equilib-
+                                                                                                                  rium constant governing the reaction
+   Fla. 2. Relative Cl, S04 and HC0 3 contents (mgjkg) of waters
+listed in Table l.                                                                                                                       albite+ K+ = K-feldspar + Na+          (2)
+                                                        Geothermal solute equilibria                                                      2753
+
+
+                              10M:;)                                         Waters from soda springs occupy positions close to those
+     '0                       RA                                          ofthe acid waters. Their generally much lower acidity should
+                           ®@) B~                8                        allow aluminium silicates to form, their increased Na;K-ratios
+                                                                          then may be ascribed to the removal of Kin the form of K-
+     Q.8
+                 ®            G                                           rich clays. Of the C02 waters, that of Lake Nyos, Cameroon
+                                                                          (LN), has a composition compatible with dissolution oflocal
+                                   // -8~
+           so•
+                                       e                                  basalt (GIGGENBACH, 1988). Only the Te Aroha (TE) water,
+                                                                          New Zealand, shows close approach to full equilibrium with
+     0.0
+                                                                          the rock.
+                                                                             Of the waters considered here, the deep well discharges
+No                                                                10K
+                                                                          have Na and K contents compatible with attainment of water/
+                                                                          feldspar equilibrium. The acid and C0 2-rich waters occupy
+                                                                          positions intermediate between rock dissolution and equili-
+                                                                          bration. The apparent partial re-equi!ibration thus indicated
+                                                                          may be due to preferential leaching of sodium or the removal
+                                                                          of K-rich alteration products such as alunite at high, clays at
+                                                                          lower acidities, but is unlikely to reflect attainment of equi-
+                                                                          librium with feldspar at temperatures much higher than dis-
+                                                                          charge temperatures. The acidity and high sulfate contents
+                                 Co    o.s        0.!       1.0
+                                                                          of the first group of waters provide early warning signs that
+                                                                          Na/K-temperatures are likely to be unrealistic; in the case of
+   FIG. ~· Plo.t of IOcMJ(IOcMg + Cc,) versu.1 lOcJJ(IOcK +eN,) of
+waters hsted to Table l (c1 in mgfkg), The compositions of waters         the close to neutral, low sulfate, high C0 2 waters no such
+expected for attainment of full equilibrium with an average crustal       ready warning signals are apparent.
+rock_ as a function of temperature and of solutions of basalt {BA),          The strong dependence of Mg contents on the temperature
+gramte (OR) and an average crustal rock (A C) are shown. For symbols      of thermal discharges has long been recognised and has gen-
+see Table l and Fig. 2.
+                                                                          erally been ascribed to equilibration with chlorite (ELLIS,
+                                                                           1971) or Mg containing clays for which chlorite may serve
+then becomes, with ..YNa+ = ..YK+,                                        as a thermodynamic proxy. By use of theoretical consider-
+                                                                          ations, two potential mineral systems likely to control mag-
+                 K2 = (aNa+/aK+)(aK.feldspor/aalbioe)
+                                                                          nesium contents of geothermal discharges were identified,
+                     ~ 1.7 CNo+/CK+·                               (3)    chlorite over parts of the hydrothermal system still affected
+The activity ratio aK-felosr•r/aaJbito for the secondary feldspars        by hydrogen metasomatism, biotite as a component of a fully
+may safely be assumed to be close to unity.                               equilibrated, isochemically recrystallised alteration assem-
+   Data points for deep geothermal well discharges fall close             blage (GIGGENBACH, 1984). Uncertainties in the activities of
+to the theoretical albite/K-feldspar coexistence line suggesting          the clinochlore and phlogopite endmembers, arising from
+close attainment of fluid-rock equilibrium. Na(K ratios of                the large compositional variations of naturally occurring
+associated spring discharges are generally shifted to higher              chlorites and biotites, the close similarity in the thermody-
+values, pointing to some re-equilibration of the spring waters            namic behaviour of the two mineral systems, and the ubiq-
+during their rise to the surface. Corresponding Na/K equil-               uitous presence of chlorite in hydrothermal alteration assem-
+ibration temperatures, however, are only some 50° below                   blages suggest that the behaviour of magnesium in waters
+deep well temperatures suggesting Na/K ratios to be quenched
+at considerable depth. The sample MO represents a vigorous
+discharge of a 47° high chloride water, its inferred equilibra-                                                                          L~n
+tion temperature is with 90°C also very low. Seawater (SW)
+plots well within the stability field of K-feldspar and is ob-
+viously far from equilibrium with albite.                                                                                                -2
+   Of the highly acid waters, two show Na(K-ratios corre-
+sponding to isochemical leaching of crustal rocks (KI, T A),
+                                                                                  ~
+the remainder have increased Na/K-ratios suggesting pref-                     -'2
+erential leaching of sodium or removal of some of the po-                         ~
+                                                                              0                                                           -1
+tassium in the form of secondary alteration products. Under                   a.
+                                                                              .Q I.
+the acid conditions, K-containing aluminium silicates are
+unstable, the most likely K-mineral to form is alunite (HEM-
+LEY and JONES, 1964). Actual deposition ofthis mineral has
+                                                                                      t-----fJ(iJ---~!>---AVERI>GE C R U 5 l - - - - 1 0
+been reported for both the White Island (WI) and Ruapehu                              }---_c;;;.'---------GRANilE------1
+
+(RU) waters (GIGGENBACH, 1975b). No surface deposition
+of alunite has been reported for the two remaining acid waters                                          100'            200'
+as discharged at Guayabal, Costa Rica (MY) and Banos                          FIG. 4. Empirical, theoretical and analytical Na/K-activity ratios
+Georginas, Guatemala (ZU); their high Na/K-ratios may be                   of thermal waters as a function of temperature. For symbols see Table
+ascribed to the deposition of K-Al-sulfates at depth.                      I and Fig. 2.
+2754                                                                   W. F. Giggenbach
+
+
+approaching attainment of full equilibrium may adequately                           The effect of the incorporation of muscovite and clinochlore into
+be described, in terms of endmember components, by the                           naturally occurring illites and chlorites may be assessed by use of
+                                                                                 their activities reported by CAPUANO and COLE ( 1982) for drill cut-
+reactions                                                                        tings from the Roosevelt Hot Springs and by WALSHE (1986) for a
+                                                                                 wide range ofhydrothermallayer silicates. For these samples, values
+0.8 muscovite+ 0.2 clinochlore + 5.4 silica + 2 Na+ <:2
+                                                                                 of log amu<oovi~e vary from -0.73 to -0.!5 with a mean of -0.33, log
+                                                                                 Oclinochlcre from -4.7 to -1.3 with a mean of -2.2. The activities of
+          2 albite+ 0.8 K-feldspar + 1.6 water+ MgH                      (4)
+                                                                                 the feldspar endmembers may safely be assumed to be close to unity,
+and                                                                              the logarithm of the activity product AP = log (a:;;~"'ov!teO~i~oct.lore)
+                                                                                 then may vary from -1.5 to -0.4 with a mean of -0. 7. The effect
+0.8 muscovite+ 0.2 clinochlore + 5.4 silica + 2K+ <:2                            on log (aMi'•/a~·) corresponds to
+
+                       2.8 K-feldspar + 1.6 water + Mg2+.               (5)                                                                           (8)
+
+The generally observed supersaturation of geothermal solu-                        as shown in Fig, 5 for the above limits. The rock dissolution process
+tions with respect to silica is taken into account by assuming                    is indicated by two lines representing the dissolution of l 0 g and 100
+its activities to be controlled by equilibrium with its micro-                    g of an average crustal rock in I kg of water. Comparison of analytical
+                                                                                  and theoretical information again is based on Eqn (I). For the iso-
+crystalline form, chalcedony; water fugacities are controlled
+                                                                                  coulombic reactions considered here, the activity coefficients for
+by the presence of liquid water. Corresponding equilibrium                        mono- and di-valent ions can be assumed to be closely related through
+constants then become                                                             .Yf ~ .Y2 (LINDSAY, 1980).
+        K4 = (aMg>+/a~a+)(ailoilca~~feldsp./a:;;~sc.a~ifnochlore)       (6)         In the case of aMsl•/a~ •• (Fig. 5a), deep well discharges
+                                                                                  plot close to the theoretical lines albeit with a tendency to
+        K~ = (aM 8>+/ak+)(a~~fcldsp./a~~sc.a~tr.ochlore).               (7)
+                                                                                  deviate to higher relative Mg contents. Associated spring dis-
+Values for K4 and K 5 were obtained by use of the hydrolysis                      charges are shifted parallel to the theoretical trend apparently
+constants provided by BOWERS et a/. ( 1984), their resulting                      suggesting maintenance of water-rock equilibrium during
+temperature dependences are shown in Figs. 5a and Sb for                          their rise to the surface. An exemption are the samples from
+activities of unity of the endmember phases involved.                             the Zuni! area in Guatemala (ZU) where the neutral spring
+                                                                                  discharge appears to be strongly affected by admixture of the
+                                                                                  nearby high sulfate water (B. Georginas).
+                                                                        Lnm          All acid waters occupy positions far from the equilibrium
+                                                      '1!9                        lines and over a range expected for rock dissolution. Of the
+                                                    average
+                                                     cru.st
+                                                       I
+                                                                        3         soda springs, Te Aroha (TE) and Radkersburg (RA) appear
+                                                     IOOg
+                                                                                  to approach equilibrium most closely. The compositions of
+                                                                         4
+                                                                                  Lake Nyos (LN), Acque Albule (AA) and Omapere Soda
+                                                   Mg/Na2                         Spring (NG) are likely to be controlled by rock dissolution
+                                                                         5        rather than equilibration. At a temperature of 4 °C, the com-
+                                                                                  position of seawater would be compatible with full equilib-
+                                                                         6
+                                                                                  rium with respect to reaction (4).
+                                                                                     The distribution of data points in Fig. 5a clearly shows
+                                                                         7
+                                                                                  that relative Na/Mg-contents of acid waters and of most of
+                                                                                  the soda springs are close to those expected for dissolution
+                                                                         e
+                                                                                  of crustal rock suggesting that preferential leaching of Na, to
+                                                                                  give rise to the high Na/K-values of Fig. 4, is not important
+                                                               2
+                                                   Mg/K                           The increased Na/K-ratios, therefore, are more likely to be
+                                                                                  due to the deposition of K-rich alteration phases.
+                                                                         2
+                                                                                     The K, Mg-contents of deep well discharges again point
+                                                       1pq                        to close attainment of equilibrium with respect to Eqn. (5)
+                                                    a~~~~~e                       {Fig. 5b). Associated springs are shifted to higher aMJai-val-
+                                                           I            3
+                                                      100g                        ues, again quench temperatures some 50° below their deep
+                                                                         4        temperatures are indicated. Instead of being significantly re-
+                                                                                  moved from the rock equilibration lines as in Fig. 4, the
+   0                                                                              compositional ranges of dissolved rock now coincide with
+                                                                         5
+                                                                                  equilibrium compositions over low to intermediate temper·
+   -1
+                                                                         6        atures. The position of data points for the acid waters close
+                                                                                  to the rock equilibrium line, therefore, is not too surprising;
+  -2
+        ®                                                                7        the position of some well above the rock dissolution range
+              t ('C)         ro•                               3C()•              (MV, TA) again points to the deposition of K-rich minerals.
+                                                                                     In contrast to Fig. Sa, the compositions of soda springs
+    Fro. 5. Empirical, theoretical and analytical activity quotients in-
+                                                                                  agree with attainment of equilibrium with respect to reaction
+volving Na (A), K (B) and Mg. Chlorite-illite-feldspar coexistence
+lines are shown as a function (lf variations in mineral activities ac-            (5), suggesting that the system K-Mg approaches mineral-
+cording to Eqn. (8). For S)•mbols see Table I and Fig. 2, AP log                  fluid equilibrium at temperatures down to 25° even in a
+(afn~!l(cvilea~ifnocblote}.                                                       comparatively aggressive environment. The thermodynamic
+                                                                 Geothermal solute equilibria                                                        2755
+
+
+behaviour of the K-Mg-clays, likely to form at these low tem-                     until kaolinite precipitates. From then onwards the system moves
+peratures, appears to be still described adequately by their                      along the kaolinite boundary until the solution becomes saturated
+                                                                                  with respect to solid silica (chalcedony, quartz). At fixed silica activ-
+thermodynamic proxies muscovite and clinochlore.
+                                                                                  ities, ongoing rock dissolution will shift AlH-values to lower values
+   The obviously fast response to variations in temperature                       (SAvAGE, 1986) until a state corresponding to equilibrium with a
+renders K, Mg contents highly suitable as the basis for a gee-                    thermodynamically stable assemblage formed from the original rock
+thermometer. The temperatures obtained, however, will al-                         is reached. For an average crustal rock the mineralogical composition
+ways be close to those measured anyway. On the other hand,                        of this assemblage contains Na in the form of albite, Mg either as
+                                                                                  chlorite or biotite, Ca as one of the aluminium silicates, represented
+the fast response of this system may provide the means to                         by the their thermodynamic proxies laumontite at low temperatures
+differentiate among the various processes interlering with the                    and wairakite at high temperatures; K-feldspar and mica provide the
+evaluation of deep equilibration temperatures by use of the                       buffer to accommodate any aluminium not incorporated into the
+system Na-K. The findings provided by Figs. 4 and 5 also                          above mineral phases. The final stage of the alteration process, there-
+                                                                                  fore, is delineated by the intersection ofthe quartz solubility line with
+show that both rock dissolution and equilibration play an
+                                                                                  the K-mica-feldspar coexistence boundary (full equilibrium).
+important part in determining the chemical compositions of                            According to this reaction sequence, secondary albite may be ex-
+thermal waters. In order to assess the relative importance of                     pected to form well before K-feldspar. A look at Figs. 4 and 5, however,
+these processes on the individual constituents Na, K, Mg,                         indicates that equilibrium with K-feldspar is obviously much more
+Ca, a more detailed discussion of the evolution of thermal                        readily attained than with albite, most of the lower temperature waters
+                                                                                  plotting well outside the stability fields of Na-feldspar. The major
+waters during the transition from rock dissolution to equil-                      reason for this discrepancy is the fact that two-dimensional projections
+ibration is required.                                                             ofmulticomponent systems such as Fig. 6 provide only an indication
+                                                                                  of the potential stability not necessarily the actual formation of a
+       VARIATIONS IN SOLUTE CONTENTS AS A                                         given mineral. For a mineral to form, the solution has to be saturated
+         FUNCTION OF ROCK DISSOLUTION                                             with respect to all the components involved in its deposition. The
+                AND EQUILIBRATION                                                 Alwsilica-diagram of Fig. 6 takes into account only All+, H+ and
+                                                                                  Si0 2-activities; albite, however, is only able to fonn if the activities
+   In an earlier investigation into mass transfer processes in hydro-             of the additional component Na+ are also high enough.
+thermal alteration systems, the reaction path of solutions resulting                  During the initial interaction of an acid water with rock the amount
+from the dissolution of and equilibration with an average crustal                 of sodium added to the solution is assumed to be proportional to the
+rock was described in terms of AIH = log (aA 1 H/a~•) ~ersus silica               amount of rock dissolved. The amount of sodium required for the
+diagrams (GlGGENBACH, 1984). A simplified version for 200°C is                    stable formation of albite within the solute system Na-K-Mg-Ca-CI
+given in Fig. 6. It was constructed by assuming dioctahedral alkali               may be calculated by use of the simple charge balance
+clay minerals to belong to a continuous solid solution series involving
+the endmembers muscovite and pyrophyllite as described earlier                                                                                          (9)
+(GlGGENBACH, 1985). In case recent suggestions are valid that illite
+                                                                                   and a procedure based on thermodynamic equilibrium constants for
+and smectite represent distinct phases (SASS eta!., 1987), the smooth
+                                                                                   "ion exchange" reactions among tlte four cations in a fully equilibrated
+feldspar-clay boundary curves would be replaced by a series of chords
+                                                                                   system as described earlier (GIGGENBACH, 19!!4). The distribution
+marking feldspar-illite and feldspar-smectite coexistence, without
+                                                                                   of solutes as shown in Fig, 7 was obtained accordingly by assuming
+changing the overall correlations in any significant way.
+                                                                                   attainment of full equilibrium between the solution and an assemblage
+   During the initial dissolution stages, both AI and silica in solution
+                                                                                   containing albite, K·feldspar, muscovite, clinochlore and laumontite
+are assumed to increase in proportion to the amount of rock dissolved
+                                                                                   below, wairakite above 260°C. Relative concentrations of monovalent
+                                                                                   and divalent cations of Fig. 7 differ considerably from those shown
+                                                                                   earlier (GlGGENBACH, 19!!4) due to an arithmetical error in the cal-
+                                                                                   culation of tlte latter. Figure 7 here, therefore, replaces that of the
+                                                                                   earlier study. As already stated much earlier (HOLLAND, 1972; SHI-
+                                                           I~                      KAZONO, l 97!!), relative contents of divalent ions (Mg2 +, Ca 2 +) in-
+                                                           ~~
+         2.
+                                                                                   crease at low salinities with the square of the chloride content. At all
+                                                           1.,                     salinities, however, full equilibrium Mg and Ca contents decrease
+                                                           I~                      with temperature, potassium contents increase, with sodium at low
+                                                           I'"                     salinities remaining independent of temperature but increasing with
+                                                           I                       temperature considerably at high salinities. Cooling of fully equili-
+                                                           I                       brated, highly saline solutions, therefore, may lead to both K- and
+          1.5                                              I                       Na-metasomatism; of dilute solutions (<I 000 mg/kg Cl) only to K-
+                                                           I
+                PARAGONITE                                                         metasomatism.
+                ALBITE                                     II
+                                                                                      The full equilibrium cation contents thus derived may be
+                                                           I
+                                                           I                       compared to those released from the rock as shown in Fig.
+                MUSCOYlTE                                  I                       8 for the reaction of a strong acid (HCI) with an average
+         1.0    K-FELDSPAR                                 I
+                                                           I                       crustal rock. Initial rock dissolution is evaluated in terms of
+                             full/
+                             equilibrium I
+                                           I               I
+                                                           I
+                                                                                   a titration according to
+                                           I               I
+                                           I               I
+                       2ooo                I                                       where M,.,. is one of the metallic solution species Na+, K+,
+         0.5                               I                                       Mg2 +, Ca2 + present in the rock as the oxide component (M21
+                -3.0                -2.5         -2.0   log Os;DJ.                 ,0). Release of silica does not consume protons, the rock
+                                                                                   component Ah0 3 is also assumed to be quantitatively con-
+  F1o. 6. The stability ofNa- and K-aluminium silicates as a function
+                                                                                   verted to hydroxy-minerals (AI(OHh, AlOOH) and "un-
+of the activity of dissolved silica and AlH = log (aAil+/a~·) at 200°C.
+Arrows depict likely path of solutions during the transition from rock             charged" aluminium silicates (kaolinite, pyrophyllite) without
+dissolution to rock-equilibration.                                                 consuming protons. Initial rates of rock dissolution are likely
+ 2756                                                                       W. F. Giggenbach
+
+                                      C;
+                                    fm;J>gl
+
+                                     10000
+
+                                      1001)
+
+                                       1:\t
+                                                   Cl
+                                           ltl
+                                                   No
+                                           ID
+
+                                           o:
+                                           .01
+                                                                                      Mg
+
+                                                                                                                            (gl
+
+                                                                                  10C0mglkg           100 000 mg/ kg
+
+
+
+                     FIG. 7. Distribution of solute species (in mg/kg) in full equilibrium hydrothermal solutions as a function of temperature
+                   and chloride contents of 10, 1000 and 100,000 mgfkg (0.00028, 0.0283, 2.83 m).
+
+
+
+
+    l(X:X)
+                                                                                        to be fast, slowing down considerably as the "equivalence"
+                                                                         ALBITE         point is reached. The drastic drop in proton activities on
+                  100°                                                                  reaching this point will also lead to the immediate deposition
+                                                                                        of "charged" aluminium silicate such as smectites and chlo-
+        100                                                                             rites. For the systems shown in Fig. 8, this point is reached
+0,
+                                                                                        after the dissolution of 5.1 g of an average crustal rock in I
+""
+0!
+                                                                   LAUMOIHIIE
+                                                                   Ca2•                 kg of an initially 0.028 m solution of HCI (1000 mgjkg of
+.s 10
+'0
+                                                                    K-FELDSPAR
+                                                                                        chloride).
+ illd                                                                                      The amounts ofMg and Ca released by then are well above
+~
+ ;!'                                                                                    those required for full equilibrium with chlorite and either
+!!
+ :J
+                                           I                                            laumontite (100°) or wairakite (300°), respectively. In ac-
+~                                          r                                            cordance with Fig. 6, the minerals forming in this not-yet
+                                           r
+0                                                                                       full equilibrium system, however, are likely to be various
+<::I                                       I                                            layer silicates typical of argillic to phyllic alteration assem-
+0
+E
+                                           I primary                                    blages. At both 100° and 300", the amounts of sodium re-
+0                                          I neutcalisalion
+                                                                                        leased at this stage are still well below those required to form
+ 1000                                                                                   a full equilibrium assemblage involving albite. Because ofthe
+                  300°                                                                  essentially complete consumption of "free" protons further
+                                                                                        release ofNa to the solution relies now on protons generated
+                                                                   K-FELOSPAR           by the conversion of "acid" clays to more "neutral" alumin-
+        108                                                         x•
+                                                                                        ium silicates according to
+
+                                                                                        z(H-aluminium silicate) + M'+ -
+         10
+                                                                                                                       (M-aluminium silicate) + zH+.     (ll)
+
+                                                                                        The comparatively low steady state proton activities main-
+                                                                   W.AIRAKITE
+        1.0                                                                             tained by this process can be expected to lead to very slow
+                                                                   Ca •
+                                                                                        rates of rock dissolution and, therefore, to very slow rates of
+                                                                                        equilibration with respect to the system involving sodium.
+        OJ                                                                              The amount of average crustal rock required to produce a
+                                                                                        1000 mg/kg chloride solution in equilibrium with an assem-
+                                                                                        blage containing albite is 15.4 gat toooc and t4.5 gat 300"C
+        .01                                                                             (Fig. 7), three times that consumed in the fast primary neu-
+                                                                                        tralisation step. On attainment of full fluid-rock equilibrium,
+                                                                                        further rock alteration consists of very stow isochemical re-
+              amount of rock dissolved (g/ kg I 1.0           10     1CO                crystallisation (metamorphism) of the remaining rock
+                                                                                        (Fig. 8).
+   FIG. 8. Amounts ofNa, K, Mg, Ca and Si02 released during the
+di&solution of increasing amounts of an average crustal rock in a                             During the "secondary neutralisation" process as symbolised by
+0.0283 m (1000 mg/kg Cl) solution of HCI at 100° and 3Q0°C, On                             reaction (11), the relative concentrations of the three cations K+,
+reaching saturation with respect to aluminium silicates, amounts of                        Mg2+, and Ca'+, can be expected to be initially controlled by the
+Na, K, Mg and Ca in solution decrease due to incorporation into                            formation of"acid" clays in a thermodynamic environment still dic-
+respective alteration products.                                                            tated by the composition of the fluid phase (fluid dominated) but
+                                                         Geothermal solute equilibria                                                 2757
+
+rapidly approaching the ''rock dominated" environment of the full         too low. The system K-Mg appears to adjust most rapidly
+equilibrium assemblage (Fig. 8). In spite of non-attainment of full       and to attain equilibrium values even for C02-rich waters.
+equilibrium, the solution still being undersaturated with respect to
+albite, the chemistry of K and Mg may quite early on be discussed         The overlap of rock dissolution values with equilibrium values
+in terms of partial equilibration within the system K-mica]K-feldspar     again introduces uncertainties. Each of the above three sub-
+and chlorite. The chemistry of Ca is complicated by the likely early      systems then has its peculiar advantages and disadvantages.
+formation of the non-aluminium silicate calcite in C02 containing         By developing a technique allowing the simultaneous eval-
+systems, it, therefore, will be discussed separately. The presence of     uation of the effects ofrock dissolution and equilibration on
+sulfate was also not considered in the construction of Fig. 8. It is
+likely to reduce both K and Ca contents through formation of alunite      the combined system Na-K-Mg, it may be possible to elim-
+and anhydrite and, therefore, would affect the arrangement of alter-      inate some of the drawbacks associated with separate eval-
+ation zones as given in Fig. S for simple chloride waters.                uation.
+   At temperatures above 200°, well discharges were found
+to be close to equilibrium with respect to both Na- and K-                    SIMULTANEOUS EVALUATION OF WATER/ROCK
+feldspar (Fig. 4). The preservation of these high temperature                    EQUILIBRATION CONDITIONS FOR THE
+                                                                                          SYSTEM Na-K-Mg
+Na;K-ratios in associated surface spring discharges provides
+the basis for the most commonly used geothermometer. The                     Initial evaluation of correlations among three independent
+coincidence of high temperature equilibrium Na/K-values                    ~·ariables is most conveniently carried out by use of tri-linear
+with those for obviously unequilibrated acid waters, however,             or triangular diagrams. Their construction requires the con-
+introduces large uncertainties in its application. In order to            version of absolute to relative values through application of
+be able to judge the reliability ofNa/K-temperatures an in-               a linear scaling or normalising factor. Because of the non-
+dicator is required allowing a distinction to be made among               linear thermodynamic correlations among Na, K and Mg,
+waters likely to have equilibrated with the rock or not.                  comparison of analytical and theoretical information by use
+   The distribution of data points in Fig. Sa provides such a             of standard triangular plots would only be valid for given
+clear distinction between acid waters resulting from rock dis-            values ofmNa+ + mK~ + 2mMg>+. In order to render the plot
+solution and waters approaching full rock equilibrium. The                applicable at all salinities, relative Na, K, Mg-data have to
+underlying large difference in the theoretical position of data           be plotted in terms of either m~.·, mk+, 111Ms2+ or mN.•,
+points for rock dissolution and equilibration suggests that the           111K•, VmMai+, the latter conducive to a less "spread-out" pre-
+system Na-Mg may form the basis for a parameter allowing                  sentation. In gaining the ability to represent data for solutions
+equilibrated and unequilibrated waters to be separated. Use               of any salinity in one diagram, one of the most valuable fea-
+of this system as a geothermometer, by itself, is obviously               tures of triangular plots, the presentation of mixing relation-
+impeded by the likely lack of equilibrium with respect to                 ships by straight lines, had to be sacrificed. For processes
+albite at low temperatures.                                               consisting essentially of variations in relative Mg-contents,
+   A solute system involving alteration phases forming early              mixing lines still remain straight (Fig. 9).
+on in the rock equilibration process is that linking potassium               Adoption of a triangular plot involving the variables
+and magnesium as shown in Fig. 5b. High temperature data                  mNa+, 111K• and VmMa,. allows solution compositions repre-
+points again fall close to the theoretical line representing co-          senting attainment of full water-rock equilibrium for all sa-
+existence of layer silicates with feldspar (Eqn. (7)) at end-             linities to be presented in terms of a single curve. ln order to
+member activities close to unity. Data points for lower tem-              facilitate practical application, the concentration scale c; in
+perature waters occupy positions corresponding to the likely              mg/kg (Eqn. (I)) is used, in order to accommodate most geo-
+attainment of equilibrium with naturally occurring K-Mg~                  thermal waters, sodium conten.ts are divided by 1000, po-
+layer silicates. The major distinction in the behaviour of the            tassium by 100 and the square root is taken of magnesium
+system K-Mg is the apparent attainment of solution-mineral                values as measured Because of their potential use as gee-
+equilibrium at very low temperatures and even for C02·rich                thermometers, the activity quotients used in Figs. 4 and 5
+waters as represented by the soda springs. The coincidence                are converted to concentration quotients with a positive tem-
+of the composition .of some of the highly acid waters with                perature dependence. The temperature dependence of
+that expected for equilibrium, however, is likely to be for-              CK+If:N.+ adopted here is that proposed earlier (GtGGENDACH
+tuitous and to result from the overlap of the compositional               et al., 1983) and shown in Fig. 4 (19830) according to
+ranges for rock dissolution with those for rock equilibration
+                                                                                        Lkn   log (CK+/CNu•) "" 1.75 - (1390/T)       (12)
+at around IOO"C and introduces considerable uncertainties
+in the application of the quotient Mg/K2 as a geothermom-                  where T is the absolute temperature in K. It is assumed to
+eter.                                                                      describe attainment of full water/feldspar equilibrium.
+   Summarising the three sub-systems considered above, the                    For the quotient d•/CMg,. a temperature dependence par-
+one involving Na-K is likely to respond most slowly and,                   allel but 0.3 log-units above the theoretical line for the co-
+therefore, to preserve deep equilibration Na/K-ratios. The                 existence of K-feldspar with clinochlore and muscovite at
+production of similar ratios in waters obviously not in equi-              endmember activities of unity is adopted (Fig. 5b). It is that,
+librium with the rock generates large uncertainties in its ap-             slightly rounded off, reported earlier (GlGGENBACH et al..
+plication as a geothermometer. Use of the system Na-Mg as                  1983)
+a geothermometer is limited by its shallow temperature de-                              Lkm =log (ck·/CMg'+)"' 14.0- (4410/T).        (13)
+pendence and its excessive sensitivity to the addition of non-
+equilibrated waters. Addition of even minor amounts of such                Use of this temperature correlation is justified by the position
+waters leads to apparent temperatures of equilibration by far              of high temperature data points in Fig. 5b and the assumption
+275&                                                        W. F. Giggenbach
+
+
+                                                                    No/1000
+
+
+
+
+             Fla. 9. Relative Na, K, Mg contents of thermal waters. Isotherms calculated by use ofEqns. (12) and (13) are given
+           together with the full equilibrium curve. For symbols see Table I and Fig. 2.
+
+
+that measured temperatures of the lower temperature waters                  The position of data points for two soda spring discharges
+are likely to be somewhat below actual water-rock equilibra-             (TE, RA) points to attainment of partial equilibrium, the
+tion temperatures. The deviation with regard to theoretical              remaining soda spring waters and all the acid waters plot
+behaviour may also be ascribed to uncertainties in the ther-             close to the Mg-corner. Data points in this area may then be
+modynamic data used for K-feldspar, muscovite and cli-                   taken to correspond to those of"immature" waters generally,
+nochlore. At present there appears to be no reason to favor              to waters unsuitable for the evaluation of KINa-equilibration
+a theoretical over the empirical trend.                                  temperatures. For not too acid waters, K/Mg-temperatures
+   The internally consistent temperature dependence of the               may still be valid. Of these acid waters, tne composition of
+quotient C~a+/CMgH is simply obtained by use of                          Kawa Idjen (KI) corresponds to the dissolution of90 g of an
+                                                                         average crustal rock, the others show reduced alkali contents
+          Lnm     Lkrn- 2Lkn =log (C~ 0 +/CMg2+}
+                                                                         indicating removal of some of the Na and K, possibly in the
+                               = 10.5      (1630/T).         (14)        form of alunite, with Mg remaining unaffected by the de-
+                                                                         position of secondary minerals. These conclusions are sup-
+In a fully equilibrated system each of the above three rela-             ported by observations on waters from Ruapehu Crater Lake
+tionships is equally valid. As pointed out earlier, only the             during the 1971 active period (GIGGENBACH, 1975b).
+two sub-systems K-Na and K-Mg are likely to provide the                     Evaluation of analytical Na, K and Mg contents by use of
+basis for suitable geothermometers. They are presented in                Fig. 9 allows a clear distinction to be made between waters
+Fig, 9 by two sets of isotherms, their intersections correspond          suitable or unsuitable for the application ofionic solute gee-
+to the composition of waters in equilibrium with both mineral            thermometers. At the same time it allows deeper equilibration
+systems, the resulting curve is marked "full equilibrium".               temperatures and the effects of a variety of processes such as
+The compositions of waters formed through isochemical dis-               re-equilibration and mixing of waters of different origins to
+solution of an average crustal rock are shown in Fig. 9 for              be assessed for a large number of samples. The simultaneous
+the dissolution of up to I 000 g in 1 kg of water. The rocj(             evaluation facilitates also the delineation of trends and
+dissolution line thus defined is weli separated from the full            groupings among water discharges and, from these, of vari-
+equilibrium curve.                                                       ations in the nature and intensity of processes affecting the
+   As expected, high temperature well discharges plot some-              rising waters.
+what above actually measured deep temperatures on the full
+equilibrium line. Associated spring water compositions are
+shifted to lower temperatures and off the full equilibrium line                       REACfiONS I~'VOLVING CALCIUM
+indicating acquisition of Mg by the waters in response to
+                                                                            The most popular ionic solute geothermometer presently
+decreasing temperatures to be faster than that of Na. The
+                                                                         in use is the :--l"a·K·Ca-geothermometer as devised by FOUR-
+low temperature "formation water" discharge from Morere
+                                                                         NIER and TRUESDELL ( 1973). By assuming the three cations
+(MO) also plots ou the full equilibrium line suggesting at-
+                                                                         to be linked through the general reaction
+tainment of wa1er-rock equilibrium, given enough time, even
+at quite low temperatures.                                                       K+ +solid<=! fJ/2 Ca2+ + (l - j1)Na+ +solid      (IS)
+                                                      Geothermal solute equilibria                                                     2759
+
+they arrived at a value of {3 = VJ for high temperature solutions         The most important reaction leading to the formation of
+corresponding to the reaction                                          calcite in geothemal systems is the conversion of Ca-alu·
+                                                                       mini urn silicates to calcite by col of deep, probably magmatic
+          K+ +solid +± 1/ 6 Ca2 + + 2h Na+ +solid           (16)       origin, according to
+and of (3 = %for low temperature systems                               Ca-Al-silicate + C0 2 + H 20 +±
+                                                            (17)                                       CaC0 3 + 2(H-Al-silicate)       ( 19)
+FOURNIER and TRUESDELL (1973) do not report any tem-                   the "acid clays" thus formed promote further rock dissolution
+perature dependences for these reactions, from their discus-           according to Eqn. ( 11). The minimum C0 2- fugacity required
+sions it has to be concluded that they are taken to be inde-           to allow reaction ( 19) to proceed is that corresponding to
+pendent of (3 and, therefore, are given by only one equation           equilibrium of calcite with the full equilibrium mineral as-
+                                                                       semblage involving K-feldspar/K-mica according to
+        log Kts =log (aNa+laK+) + {3log (a~.~+faN ... )
+                                                                       Ca-AI 2-silicate + K-feldspar + C0 2 +±
+                 = (1647/T)- 2.24,                          (18)
+                                                                                                               CaC03 + K-mica.         (20)
+ a condition only valid if (3 is seen as a statistical weighing
+ factor and not a stoichiometric coefficient.                          Its temperature dependence is adequately represented by log
+   The apparent success of the technique gave rise to a flurry         !co, = 0.0 168t - 3. 78 where tis the temperature in oc (GIG-
+ of studies trying to provide its theoretical or experimental           GENBACH, 1984).                        .
+justification (SHIKAZONO, 1976; MICHARD and FOUILLAC,                       Initial C02-contents of deep geothermal fluids are likely
+ 1976; JANECKI et at., 1986). Quite early on, however, PACES            to be externally controlled and to reflect largely variations in
+(1975) observed a systematic deviation for the Na-K-Ca gee-             the relative proportions ofC0 2-rich magmatic fluids and COr
+thermometer below 75°C and proposed a correction term                   poor meteoric water making up the rising fluid (Fig. I). For
+involving Pea,. In 1977, FOUILLAC and MICHARD also                      any such rising fluid, there exists, a range of conditions where
+pointed out problems arising in the application of this gee-           /co,- values are likely to be below those of reaction (20) and
+thermometer to high C0 2 waters. In a valiant attempt to                therefore too low to induce calcite formation. Full equilibrium
+extend its validity range to lower temperatures, FOURNIER              fco,-values, however, drop rapidly with decreasing tempera-
+and POTIER ( 1979) proposed a Mg-correction. The general                ture (Eqn. 20) and any rising geothermal fluid with a given
+incompatibility of a common temperature dependence for                  C0 2 content can be expected to become reactive (GIGGEN-
+two quite different reactions, one essentially based on the             BACH, 1984) with respect to C0 2-induced hydrogen meta-
+ exchange of K for Na (Eqn. 16), the other of K and Na for              somatism and deposition of calcite at some stage.
+Ca (Eqn. 17), was pointed out by ARNORSSON et al. (1983b)                  Rather than starting from the high Alwend of the silica
+and BENJAMIN et at. in 1983. The latter derived two inde-               saturation lines in Fig. 6, the reaction path describing the
+pendent equations, valid below and above 100oc respectively             interaction of rising C0 2-containing geothermal fluids then
+and suggested that a range of alteration phases thermody-               is likely to hover in the vicinity of the full equilibrium point,
+namically similar to feldspars, rather than feldspars them-             deviating significantly to higher AlH-values only when relative
+selves control relative cation contents. In another recent ex-          rates of cooling of the fluids become much faster than those
+perimental study, POPE et al. ( 1987) found that the Na-K-              ofre-equilibration with the rock. The chemical environment
+Ca-geothermometer worked well for dilute chloride solutions             prevailing during the conversion of C0 2 to calcite, over large
+but not in the case of NaHC0 3 solutions.                               parts of a geothermal system, therefore, is likely to correspond
+   Based on these findings, it may be concluded that many               closely to that governed by the full equilibrium buffer and
+of the problems associated with the application of the Na-K-            the reaction linking COrfugacity and water chemistry may
+Ca geothermometer arise from its sensitivity to variations in           be written in terms of end members as
+the C02-content of geothermal fluids especially at lower tem-
+                                                                       3K-feldspar + C02 + CaH +X
+peratures. Rather than forming the basis for a geothermom-
+eter, Ca-contents oflower temperature geothermal solutions,                              muscovite+ calcite + 6 silica+ 2K+            (21)
+therefore, may to good advantage be used in the formulation
+                                                                       its equilibrium constant corresponds to
+of a valuable C02-geobarometer.
+   Well before the arrival of the Na-K-Ca-geothermometer,
+ELLIS ( 1970) had already pointed out the sensitivity of calcium
+contents to variations in the C0 2 content of thermal waters           Again the assumption ..Yf = ,Y 2 is made, silica activities are
+and had proposed a technique for the evaluation of deep                assumed to be those of chalcedony solubility and (amu•cov; 1,a-
+COrpartial pressures by use of Na-Ca-contents. The proce-              cnlc\te/a;;,;c,ocline) is set to unity. Under these circumstances the
+dure was based on the assumption of equilibrium of the waters          values of L21 =log K21 as calculated by data given by BOWERS
+with an assemblage containing feldspar, illite and calcite.            el a!. (1984) are with -1.66 ± 0.15 from 50° to 300° almost
+Calcite is an ubiquitous mineral in geothermal systems                 temperature independent. Together with the conversion fac-
+(BROWNE, 1978) and geothermal discharges have been shown               tor from activities to mg/kg (Eqn. I), the relationship linking
+to be close to saturation with respect to calcite on many oc-          analytical K- and Ca-contents tofc02 is for practical purposes
+casions (ARNORSSON et a!., 1983b; WHITE, 1986).                        adequately given by
+2760                                                        W. F. Giggenba~h
+
+            L'<<   = log (Ck•/Cc~>+) = log.fc~ + 3.0.        (23)      low to lead to C0 2 attack on Ca-aluminium silicates and the
+                                                                        formation of calcite. The values of/0 02 obtained then provide
+ Application ofEqn. {23) again is, of course, limited to systems        only a qualitative indication. The relative positions of most
+ for which close approach of equilibrium with all the mineral           of the well and associated spring discharges, straddling the
+ phases involved in reaction (21) can be assumed. In the ab-            full equilibrium line, however, clearly indicate attainment of
+ sence of calcite the correlation between Lkc and C02 does             C0 2- fugacities conducive to the formation of calcite at some
+ not apply.                                                            stage during the rise of these waters to the surface.
+    Notwithstanding the temperature independence of Lkc,                   The C0 2-fugacities derived by use of the K- and Ca-oon-
+ co~- fugacities in geothermal systems are strongly dependent          tents of some of the well discharges (Eqn. 23) may be com-
+on temperature. In order to be able to correlate the CO~­              pared to those obtained on the basis of measured total dis-
+fugacities obtained by use of Eqn. (23) to their likely equil-         charge gas contents. Assuming the ga&es to have been dis-
+ibration reference temperature, a geothermometer equili-               solved in a single liquid phase, the compositions of steam
+brating with similar speed and under similar oonditions to             discharged from Wairakei and Broadlands wells (GIGGEN-
+that of the K-Ca-geobarometer is required. The nearest sm;h            BACH, 1980) correspond to COrfugacities of between 0.2 to
+system is likely to be that involving K and Mg as described             1.1 b and 7.0 to 17 b, respecti veiy. The upper limits, likely
+above. The overall geobarometer then again is based on three           to be most representative of the undisturbed state of these
+solution components and, therefore, would be suitable for              systems, agree exactly with those obtained on the basis ofK-
+e~·aluation by use of a triangular diagram. Because of the             and Ca-contents (Fig. 10}.
+intricate correlations among .fco 2 and· the COrcontents of                The data points for the acid waters fall all well below the
+coexisting liquid and vapor phases, a more open presentation           fuli equilibrium line, a behaviour not too surprising taking
+as shown in         II) is preferred.                                  into account the certain absence of calcite and feldspars in
+   Anal~rtical values of 4c are plmted against L,,.. A~n a             the mineral suites coexisting with these \'Vaters. Comparison
+line representing full fluid-rock equilibrium (Eqn. 20) is             with the lines representing the dissolution of varying amounts
+shown together with stability boundaries for Ca-Al-silicates           of average crustal rocks (Table 1) clearly shows again that
+(GlOOENBACH, 1984). Data points below the full equilibrium             their composition is controlled by rock dissolution rather
+line correspond to the compositions of comparatively im-               than equilibration. For such waters, already identified as im-
+mature fluids \'\1th higher than full equilibrium C(h fugacities       mature by use of Fig. 9, evaluation of equilibration/co, by
+and, therefore, being reactive with respect to hydrogen meta-          use of their K-Ca-contents is not possible.
+somatism. Values above this line (ZU, CP, TO) are likely to                Of the eight soda spring waters, almost all plot close to the
+reflect comparatively low proportions of deep C02-rich vapors          rock dissolution lines. Again taking into acoount the im-
+contributing to the geothermal fluid at depth. In these systems        mature nature of these waters as indicated by Fig, 9 this is
+the C0 2-contents of the fluid tapped by the drill hole are too        quite expected. The two soda spring waters showing some
+
+
+                                       6QO
+
+
+                           0
+
+
+
+                                                                                                            0.01
+
+
+
+                           2                                                                               0:10
+
+
+
+                           3                                                                               100
+
+
+                           4                                                                               10.0
+                                0 soda
+                                   0 acid waters
+                           5                                                                               100
+                                   Q neutral -crroride INOlers
+                               0                    2        3         4
+                                                                                  5   Lllro
+
+               Fla. 10. Evaluation of CO,- fugacities in geothermal systems by use of K, Mg and Ca contents of their discharge
+            waters. For symbols see Table I and Fig. 2. The stability fields of some Ca-AJ-silicates are shown as a function of
+           fc:o, and temperature together with lines representing solutions of typical crustal rocks.
+                                                           Geothermal solute equilibria                                                  2761
+
+apparent approach to fluid/rock-equilibrium, those from Te                  involving much fewer components, would have given the same an-
+Aroha (TE) and Radkersburg (RA) (Fig. 9), give equilibration                swer.
+temperatures of around 130° at COrfugacities of0.9 and 10
+                                                                               Most of the drawbacks of single species and global tech-
+b, respectively. Both are associated with active deposition of              niques are overcome by the use of isomolar concentration
+calcite at the surface thus confirming calcite supersaturation,
+                                                                            ratios in the case of gases (GJGGENBACH, l 987) or isocou-
+at least under surface discharge conditions. Deposition of
+                                                                            lombic concentration quotients, as discussed above, in the
+calcite at shallow levels or even during sampling may then
+                                                                            case of ionic solutes. These approaches are in accordance
+be responsible for the very low Ca-content oft he Radkersburg
+                                                                            with the general rule that comparison of analytical and theo-
+sample and the correspondingly very higb apparent C02-fu-                   retical information in geochemical systems should be carried
+gacity. The C02 pressure indicated for the Te Aroha water                   out as much a~ possib!e on the basis of ac1ually measured
+of around I bar is that expected for such lower temperature,                variables and variable by variable (GIGGENBACH, 1987). The
+calcite depositing springs.                                                 two diagrams represented by Figs. 9 and l 0, based on readily
+   From the above findings it can be concluded that evalu-                  available analytical information, fulfil this condition; the
+ation of!co, by use of K-Ca contents of discharge waters is                 overall treatment essentially preserves the identity of each
+only reliable for data points close to the full equilibrium line.           variable and allows secondary processes affecting each variable
+For data points deviating significantly, the full equilibrium               to be assessed individually.
+tine may be taken to separate waters from two distinct alter-                  The above findings also show that one of the most im-
+ation environments: those plotting below in Fig. l 0 are likely             porumt additional requirements in the formulation of a
+to come from an alteration system dominated by acid fluids,                 geoindicator is the strict delineation of its limits of applica-
+those plotting above from a rock dominated, C02-deficient                   bility. In the graphical evaluation ofwater-rock equilibration
+environment.                                                                by use of Fig. 9, two areas marked partially equilibrated waters
+                                                                            and immature waters were distinguished. They are defined
+                  PRACfiCAL APPLICATIONS                                    by the full equilibrium line and another apparently quite
+                                                                            arbitrary [;Urve separating tne area where the Na-K-.\1.g-geo-
+   The wide range of chemical geothermometers hitherto                      thermometer may be applied with confidence from one rep-
+proposed and to varying degrees presently in use may be                     resenting immature waters likely to reflect the effects of rock
+subdivided into several categories, depending on the number                 dissolution rather than rock equilibration. ln order to facilitate
+of components involved in their formulation. The most sim-                  numerical evaluation, a "maturity index" measuring the de-
+ple ones are those based on uni-variant reactions sucb as the               gree of attainment of water-rock equilibrium would be useful.
+silica geothermometer and a number of gas geothermometers                   Such an index may be obtained by first combining the Na-
+as proposed by ARNORSSON e! al. ( 1983a,b) and discussed                    K- and K-Mg-geothermometers as represented by the equa·
+by ARNORSSON and SVAVARSSON (!985). Their major dis-                        tions
+advantage is their high sensitivity to secondary processes such
+as dilution, and in the case of gas geothermometers, to vapor                              lkn =   1390/(1.75- Lkn)- 273.2               (24)
+loss or condensation and errors in the estimates of vapor-
+                                                                                          l;..m    4410/(14.0   Lkm)- 273.2              (25}
+liquid ratios.
+    At the other end of the spectrum are "global" techniques                 to form a temperature independent equation for the full
+irwolving a large number of constitt:.ents and based on the                  equilibrium cun·e accord~ng to
+in herem assumption that all these constituents have been in
+equilibrium simultaneously at some stage and that their
+compositions are still representative of the conditions in this
+deeper equilibration zone. Examples are gas geothennometers                  or
+proposed by GIGGENBACH ( t 980} on the basis of reactions
+involving the formation ofCH 4 and NH 3 , or those based on
+the reconstruction of the deep equilibrium fluid as proposed,                The coefficients 0.315 represents the ratio ofvan't Holf
+e.g., by MICHARD and ROE.KENS (1983) and REED and                            slopes for the two geothermometers, the value of mi = 457
+SPYCHER (1984).                                                              the concentration of sodium required for given values of
+   Application of these techniques is valid in the case of deep well         c~ 37 cKirs to obtain full equilibrium. As discussed in detail
+discharges likely to be representative of the deep equilibrium envi-         above (Fig. 8), the major cause of non-attainment of water-
+ronment, but questionable in the case of natural surface discharges.         rock equilibrium in geothermal solutions approaching full
+For these fluids, subject to secondary processes such as partial re-
+                                                                             equilibrium is the siowness of the process supplying the com-
+equilibration to lower temperatures, dilution or steam loss, the results
+become inconclusive. Major disad1•antages of these mJ.;.1icompor.e~.t        paratively large equllibdum oontents ofNa especially in lower
+tcch:1iques lhen are their depende.nce on virtually complete and             temperature 50lutioDs. Lack of equilibrium, therefore, is l~kely
+resentative analyses of thermal discharges and on the availability           to be reflected in Na-contents of the waters being too low.
+reliable thermodynamic information for a large number of mineral             The apparently quite arbitrary line in Fig. 9 separating im-
+and Jluid phase species, lheir limited ability to allow any further
+ready interpretation or inlercomparison among a large number of              mature from partially equilibrated waters actually corre-
+samples and their general unwieldiness. A useful aspect of these global      sponds to a value of M!, the "maturity index", of 2.0 ac-
+techniques is their ability to reveal attainment of equilibrium among        cording to
+a large number of fluid and mineral components. Under these cir·
+cumstances, however, any geoindicator based on a suitable subsystem,                                                                      (28)
+2762                                                     W. F. Giggenbach
+
+
+                                                             Na/1000
+
+                                                                                 cNj1000 + cK/100 .. VcMg = S
+                                                                                       0
+                                                                                   "       ,b-No "=CN/10 S
+                                                                                           "%-Mg "=100   vc- IS
+                                                                                                             Mg
+                                                                                             ci in mg/ kg
+
+
+
+
+                                    40
+
+
+
+
+         Flo. II. Blank diagrams for the evaluation of Na·K and K-Mg equilibration temperatures (A) and of C0 2-fugacities
+       (B) by use ofNa, K, Mg and Ca contents of thermal waters. The C02-contents of liquid and vapor phases as a function
+       ofko, and temperature are only valid for low salinity systems. The rock dissolution line of Fig. lib refers to solutions
+       of 10, l 00, 1000 g of an average crustal rock in l kg of water.
+                                                           Geothennal solute equilibria                                                        2763
+
+or                                                                          peratures. Simple dilution by non-mineralised waters also
+                                                                            causes minor shifts in the position of data points towards the
+                                                                 (29)
+                                                                            Mg-corner. In the case of boiling chloride springs, even if
+The curve thus defined, however, should only be taken as a                  unaffected by admixture of immature waters, K-Na-temper-
+ rough guideline as the reliability of the Na-K-Mg-geother-                 atures are likely to reflect minimum values, deep temperatures
+ mometer is likely to decrease gradually with MI, the reliability           being often considerably higher as shown by the position of
+of tkn decreasing more rapidly than that of tkm. The main                   data points for well and associated spring samples in Fig. 9.
+value of the MI = 2.0 curve lies in its use of distinguishing                  Close attainment of water-rock equilibrium even at lower
+waters suitable for the application of the K-Mg-Ca-geoba-                   temperatures, e.g. in essentially stagnant reservoirs of for-
+rometer or not.                                                             mation waters, is indicated by the water discharged at Morere
+   Equations (24), (25) and (28) allow a purely numerical                   (MO). Seawater has a maturity index of2.09 well below that
+evaluation of the Na-K-Mg-geoindicator. The graphical                       expected for full equilibrium of 2.66. Both tkn of 162°C and
+technique of Fig. 9, however, has the advantage of allowing                 tkm of 97°C possibly reflect the high temperatures of its in-
+simultaneous evaluation of a large number of samples, a pre-                teraction with basaltic material along mid-ocean ridges.
+liminary visual statistical assessment and the delineation of                  As pointed out above, before applying the K-Mg-Ca-geo-
+trends and groupings. In order to facilitate application of the             barometer the suitability of a water should be checked by use
+graphical technique a blank version of Fig. 9 is given in Fig.              of Fig. 1 Ia or by determining its maturity index which should
+ !!a. It may be photocopied or reproduced by use of the data                be above 2.0. Again a blank diagram is presented in Fig. 11 b.
+given in Table 2. Relative Na, K, Mg-contents required in                   The curves relating C02-fugacities and the CO:!-contents of
+plotting the curve for MI = 2.0 by computer may be obtained                 coexisting vapor and liquid phases were drawn by use of data
+from Eqn. (29) by setting cK to unity or by dividing the                    given in Table 2 assuming ideal gas behaviour and may,
+amounts ofNa given in Table 2 by 4.57.                                      therefore, be applied only to low salinity systems ( <0.1 m)
+   Figure 1la also contains a curve marked weirbox, it de-                  at pressures < 100 bar. The relationships used are
+scribes the position of waters subject to maximum steam loss
+through flashing from their full equilibrium temperature to
+ 100°C. Again lines for rock dissolution are given, they rep-                                                                                  (30)
+resent the composition of waters resulting from the dissolution
+of varying amounts of crustal rocks (Table 1) in 1 kg of water.             where reo, are the mole-ratios nc 0 ,/nH1o in the vapor and
+   For waters plotting below the full equilibrium line, K-Mg-               liquid phase respectively, /H,o the vapor pressure of water
+temperatures are lower than K-Na-temperatures. Because of                   and Bca,_ the distribution coefficient rca,,vlrco 2,1 of C0 2 at a
+the faster rate of equilibration in the system K-Mg, values of              given temperature. The temperature dependences of/H,o and
+tkm are likely to reflect conditions at shallower levels, with tkn          Bco1 (GIOGENBACH, 1980) are given, with adequate precision,
+those at considerable depth. A number of additional processes               by
+such as admixture of immature waters with their generally
+high Mg-contents wil1 also lead to deviations from the full                                logfH,o = 5.51- 2048i(l + 273.2)                    (31)
+equilibrium curve and to different K-Na- and K-Mg-tem-
+                                                                                          log Bco, = 4.7593 - 0.01092t                         (32)
+
+                                    TABLE II
+                                                                            with tin °C
+                                                                               The C02-content of the fluids in wt% may be obtained
+  Data useful in the construction at Figs 11A and l1B,                      from the values of reo, by use of
+  cr in mg/kg, ti in bar.   Number of eqn in brackets.
+                                                                                          %C02 b.w. = 244rco,/(1 + 2.44rcoJ·                   (33)
+t'C)
+
+          ( 12)
+                                                                            The full equilibrium line is given by Eqn. (20) and may be
+                                                                            expressed in terms of Lkm according to
+ 20'     97 900     100   109880        0.02    34 750         .0004
+ 40'     48 ?59     100   12035.        0.0?    2l   010       .0008
+                                                                                           4.c = log Ccf-Jcc.)
+ 60'     26 404     100   1719.0        0,20    12 710         .0017                            = logfco, + 3.0
+ ao•     15 327     100   306. 10       0.47     7 690         .0037
+100'      9   431   100   65.600        1.01     4 650         .0079                            = 0.0168t- 0.78
+120~      6 097     100   16.430        1.98     2 810         .0112
+140'      4 1ll     100   4.7080        3.61     1 700         .0373                               74.09/(14.0- Lkrn)- 5.37.                   (34)
+160'      2 876     100   1.5140        6,18     1 030         .0809           Again the ranges of water compositions resulting from the disso-
+180"      2 075     100   0.5380       10.02         622      .1754         lution of tO, 100 and WOO g of an average crustal rock (Table 1) in
+200(1     1 540     100   0.2090       15,54         376      .3800          I kg of water are shown. By applying Fig. II b only to waters with
+220°      1 170     100   0. 0874      2~. l8        2~7      .8240         Ml :> 2.0, those reflecting rock dissolution should have already been
+240"          909   !CO   0.0392      33.44          13B     1~'187
+                                                                            eliminated. In spite of its low maturity index of 2.06, just within the
+2eo•
+                                                                            applicability range of 2.0 to 2.66, the data point for seawater is also
+              119   100   0,0187       4e.a8          83     3. 870
+                                                                            given in Fig. 1 I b. Its position again is far from the full equilibrium
+280'          579   100   0,0094      64.12           50     8.395
+                                                                            line but quite close to the basalt dissolution line (Fig. 10) suggesting
+300'          473   100   0.0049      85.81           30    18.:20          that seawater represents a solute system far from any equilibrium
+320.          392   100   0.0027     112.70           18    39.45           involving minerals likely to control fluid chemistry in geothermal
+340'          329   100   0.0016     145.90           ll    85.50           systems.
+2764                                                              W. F. Giggenbach
+
+    Figure 10 also contains stability ranges ofCa-aluminium silicates        BOWERS T. S., JACKSON K. t and HELGESON H. C. ( 1984) Equilib-
+ as a function of ko, and temperature as derived earlier (GIGGEN-              rium Activity Diagrams. Springer-Verlag.
+ BACH, 1984). Minerals commonly observed in geothermal alteration            BRIMHAll G. H. and GHIORSO M.S. ( 1983) Origin and ore-fanning
+ assemblages (BROWNE, I 978), but with highly variable and frequently          consequences of the advanced argillic alteration process in hypogene
+ unknown compositions, such as smectites and epidotes, have heen               environments by magmatic gas contamination of meteoric fluids.
+ omitted. Their potential stability ranges overlap witl'l those of their       Econ. Geof. 78, 73-90.
+ thermodynamic proxies laumontite and wairakite. With increasing             BROWNE P.R. L. (1978) Hydrothermal alteration in active geothennal
+fi:0 , the latter are converted to kaolinite or pyrophyllite. The corre-        fields. Ann. Rev. Earth Plant. Sci. 6, 229-250.
+sponding boundaries describe maximum C02 fugacities for the for-             BURt-,'HAM C. W. (1979) Magmas and hydrothermal fluids. In Geo-
+ mation of calcite from Ca-aluminium silicates according to reaction            chemistry of Hydrothermal Ore Deposits (ed. H. L BARNES), pp.
+( 1!f) and delineate. together with the full equilibrium curve (Eqn.            71-136. J. Wiley & Sons.
+ 20), the          of calcite formation in rising geothermal fluids and,     CAPUANO R. M. and COLE D. R. (!982) Fluid-mineral equilibria in
+therefore,         range of applicability of the K-Ca-geobarometer. A          a hydrothennal system, Roosevelt Hot Springs, Utah. Geochim.
+simplified eqn describing this upper leo, limit, valid from 80° to             Cosmochim. Acta 46, 1353-1364.
+320°C, is                                                                    CATHLES L. M. (1977) An analysis of the cooling of intrusives by
+                      logfco1 = 0.0185t     3.48.                  (35)        groundwater convection which includes boiling. Econ. Geo/. 72,
+                                                                               804-826.
+Data points outside this range are likely to represent waters from           CHou L and WOLLAST R. ( 1984) Study of the weathering of albite
+highly immature alteration systems dominated by acid fluids or from            at room temperature and pressure with a fluidized bed reactor.
+rock dominated alteration systems with low reactivities of C02, as             Geochim. Cosmochim. Acta 48, 2205-2217.
+indicated. The effects of a series of secondary processes such as con-       ELLIS A. J. ( 1970) Quantitative interpretation of chemical charac-
+ductive cooling, dilution and boiling on }Co, have been discussed in           teristics of hydrothermal systems. Geothennics 2, 516-528.
+detail earlier (GIGGE!'IBACH, 1984).                                         ELLIS A. J. ( 1971) Magnesium ion concentrations in the presence of
+                                                                               magnesium chlorite, calcite, carbon dioxide, quartz. Amer. J. Sci.
+   The above techniques were derived for rising hydrothermal                   271, 481-489.
+solutions where interaction with the rock can be assumed to                  ELLIS A. J. and MAHON W. A. J. ( 1964) Natural hydrothermal systems
+consist largely of initial rock dissolution in waters formed                   and experimental hot water/rock interactions. Geochim. Cosmo-
+                                                                               chim. Acta 28, 1323-1357.
+through absorption of magmatic vapors followed by more                       ELLIS A. J. and MAHON W. A. J. ( 1967) Natural hydrothermal systems
+gentle H-metasomatism associated with the conversion of                        and experimental hot water/rock interactions {Part II). Geochim.
+C02 to calcite and of "acid" clays to "neutral" aluminium                      Cosmoclrim. Acta 31, 519-538.
+silicates. The other major alteration process is K-metaso-                   ELUS A, J. and MAHON W. A. J. ( 1977) Chemistry and Geothermal
+                                                                               Systems. Academic Press, 392p.
+matism in major upflow zones in response to conductive or                    ELLIS A. 1. and WILSON S. H. ( 1960) The geochemistry of alkali
+isenthalpic (boiling) cooling (GIGGENBACH, I 984). For other                   metal ions in the Wairakei hydrothermal system. N. Z. J. Geol.
+systems the above techniques may, in modified fonn, still be                   Geophys. 3, 593-617.
+applicable. In the case of seawater driven alteration systems                EUGSTER H. P. ( 1985) Granites and hydrothermal ore deposits: A
+(SEYFRIED and BISCHOFF, 1981) the starting fluid is obviously
+                                                                               geochemical framework. Mineral Mag. 49, 7-23.
+                                                                             FOUILLAC C. and MICHARD G. ( 1977) Sodium, potassium, calcium
+seawater; in the case of interaction of fluids derived through                 relationships in hot springs of Massif Central. Proc. 2nd Intl. Symp.
+leaching of evaporitic material, initial water compositions                    on Water-Rock Imeraction, Strasbourg 3, 109-116.
+may be characterised by the predominance of sodium with                      FOURNIER R. 0. (1979) A revised equation for the Na/K geother-
+the full-equilibrium curve of Fig. 9 being approached from                     mometer. Geoth. Resources Council, Trans. 3, 221-224.
+                                                                             FOURNIER R. 0. and POTTER R. W. (1979) Magnesium correction
+the Na-corner.                                                                 to the Na-K-Ca chemical geothennometer. Geochim. Co.smochim.
+                                                                               Acta 43, 1543-1550.
+                                                                             FOURNIER R. 0. and TRUESDELL A. H. (1973) An empirical Na-K-
+Acknowledgements-The author wishes to thank R. L. Goguel,                      Ca geothermometer for natural waters. Geochim. Cosmochim. Acta
+Chemistry Division, DSIR, for his expert help with atomic absorption           37, 1255-1275.
+analyses and R. 0. Fournier and R. W. Henley who reviewed an                 GIGOENBACH W. F. ( 1975a) Variations in the carbon, sulfur and
+earlier version for helpful comments.                                          chlorine contents of volcanic gas discharges from White Island,
+                                                                               New Zealand. Btilf. Volcano/. 3~, 15-27.
+Editorial handling: E. J. Re!'lrdon                                          GIGGENBACH W. F. ( 1975b) The chemistry of Crater Lake, Mt. Rua-
+                                                                               pehu (New Zealand) during and after the 1971 active period. New
+                          REFERENCES                                            Zealand J. Sci. 17, 33-45.
+                                                                             GJGGEN!lACf I W. F. ( 1977) The isotopic composition of sulphur in
+ARNORSSON S. and SVAVARSSON H. (1985) Application of chemical                  sedimentary rocks bordering the Taupo Volcani Zone. In Geo-
+  geothermometry to geothermal exploration and development.                    cliemisuy 1977; NZ DSIR Bull. 218, pp. 57-64.
+  Geollr. Resources Council. Trans. 9, 293-298.                              GJGGEN!lACH W. F. {1980) Geothermal gas equilibria. Geochim.
+ARNORSSON S., Gu!'INLAUGSSON E. and SVAVARSSON H. (l983a)                      Cosmochim. Acla 44,2021-2032.
+  The chemistry o: geothermal waters in lcela:1d. II. Mineral equi-          GIGGENBACH W. F. (1981) Geothermal mineral equilibria. Geochim.
+  libria and independent variables controlling water compositions.             CosmociJim. Acta 45, 393-410,
+  Geochim. Cosmochim. Ac·ta 42, 523-536.                                     GJGGENBACH W. F. ( 1984) Mass transfer in hydrothermal alteration
+AR~ORSSOK S., GUNNLAUGSSON E. and SVAVARSSON H. (l983b)                        systems. Geochim. Cosmochim. Acta 48, 2693-27 I l.
+  The chemistry of geothermal waters in Iceland. Ill. Chemical               GJGGENBACH W. F. ( 1985) Construction of thermodynamic slability
+  geothermometry in geothermal investigations. Geoc·him. Cosmo-                diagrams involving dioctahedral potassium clay minerals. Chem.
+  chim. Aeta 42, 567-577.                                                      Geol. 49,231-242.
+BEI'<JAMIN T .• CHARLES R. and VI DALE R. ( 1983) Thermodynamic              GJOGENBACH W. F. (I 987) Redox processes governing the chemistry
+  parameters and experimental data for the Na-K-Ca-geothermom-                 of fumarolic gas discharges from White Island, New Zealand. Appl.
+  eter. J. Volcano/. Geoth. Res. 15, 167-186.                                  Geochem. 2, 143-161.
+BORISOV M. V., RYZHENKO B. N. and KRAYNOV S. R. (1985) In-                   GJGGENBACH W. F. ( 1988) Water and gas chemistry of Lake Nyos,
+  fluence of the acid-base properties of rocks on the composition of           Cameroon, and its bearing on the eruptive process. J. Volcano/.
+  equilibrated aqueous solutions. Geochemistry /mi., pp. 87-94.                Geoth. Res. {:n press).
+                                                          Geothermal solute equilibria                                                       2765
+
+GIGGENBACH W. F. and GLASBY G. P. (1977)The influence of ther-                mometry and studies of boiling and dilution. Geochim. Cosmo-
+  mal activity on the trace metal distribution in marine sediments            chim. Acta 48, 1479-1492.
+  around White Island, New Zealand. NZ DSIR Bull. 218, 121-                 ROSE W. I., CHUAN R. L., GIGGENBACH W. F., KYLE P. R. and
+   126.                                                                       SYMONDS R. B. (1986) Rates of sulfur dioxide emissions from
+GIGGENBACH W. F. and LE GUERN F. (I 976) The chemistry of mag-                 White Island volcano, New Zealand, and an estimate of the total
+  matic gases from Erta'Ale, Ethiopia. Geochim. Cosmochim. Acta                flux of major gaseous species. Buff. Volcano/. 48, 181-188.
+  40, 25-30.                                                                RUAYA J. R. and SEWARD T. M. (l987)The ion-pair constant and
+G!GGENBACH W. F., GONFIANTINI R., JANGI B. L. and TRUESDELL                    other thermodynamic properties of HCI up to 350•c. Geochim.
+  A. H. ( 1983) Isotopic and chemical composition ofParbati Valley             Cosmochim. Acta 51, 121-130.
+  geothermal discharges, NW-Himalaya, India. Geothermics 12, 199-           SASS B. E., RoSENBERG P. E. and KIITR!CK J. A. ( 1987) The stability
+  222.                                                                         of illite/smectite during diagenesis: An experimental study. Geo-
+GOGUEL R. L. (1983) The rare alkalies in hydrothermal alteration              chim. Cosmochim. Acta 51, 2103-2115.
+  at Wairakei and Boradlands geothermal fields, NZ. Geochim. Cos-           SAVAGE D. ( 1986) Granite-water interactions at 100°, 50 MPa: An
+  mochim. Acta 47, 429-437.                                                    experimental study. Chern. Geol. 54, 81-95.
+HEMLEY J. J. (1967) Aqueous Na/K ratios in the system K 20-Na 20-           SAVAGE D., CAVE M. R., MILDOWSKI A. E. and GEORGE I. (1987)
+  Ah0l-Si02-H20. Program, 1967 Ann. Meeting, Geo/. Soc. Amer.                  Hydrothermal alteration of granite by meteoric fluid: An example
+  New Orleans. pp. 94-95.                                                      from the Cammellis Granite, United Kingdom. Contrib. ,Hineral.
+HEMLEY J. J. and JONES W. R. (1964) Chemical aspects of hydro-                Petrol. 96, 39 1-40 5.
+  thermal alteration with emphasis on hydrogen metasomatism.                SCI-IRAMKE J. A., KERRICK D. M. and LASAGA A. C. ( 1987) Tbe
+  Econ. Geol. 59, 538-369.                                                    reaction muscovite+quartz <=t andalusite+K-feldspar+water. Part
+HENLEY R. W. and McNABB A. ( 1978) Magmatic vapor pluf!les and                I. Growth kinetics and mechanism. Amer. J. Sci. 287, 517-559.
+  groundwater interaction in porphyry copper emplacement. Econ.             SCHOEN R., WHITE D. E. and HEMLEY J. J. (1974) Argillization by
+  Geo/. 73, 1-20.                                                             descending acid at Steamboat Springs, Nevada. Clays Clay Mineral.
+HENLEY R. W., TRUESDELL A. H., BARTON P. B. and WHITNEY                       22, l-22.
+  J. A. ( 1984) Fluid-mineral equilibria in hydrothermal systems. Rev.      SEYFRIED W. E. and EliSCHOFF J. L. (l981) Experimental seawater-
+  in Econ. Geol. I, 267.                                                      basalt interaction at 30o•c, 500 bars; chemical change, secondary
+HOLDREN G. R. and SPEYER P. M. ( 1985) pH dependent changes                    mineral formation and implications for the transport of heavy
+  in the rates and stoichiometry of dissolution of an alkali feldspar          metals. Geochim. Cosmochim. Acta45, 135-147.
+  at room temperature. Amer. J. Sci. 285, 994-1026.                         SHIKAZONO N. (1976) Thermodynamic interpretation ofNa-K-Ca
+HOLLAND H. D. ( 1972) Granites, solutions and base metal deposits.            geothermometer in the natural water system. Geochem. J. 10,47-
+  Econ. Geol. 67, 281-301.                                                    50.
+JANECKI D. R., CHARLES R. W., BAYHURST G. K. and BENJAMIN                   SH!KAZONO N. (1978) Possible cation buffering in chloride-rich geo-
+  T. M. ( 1986) The physicochemical basis of the Na-K-Ca geother-             thermal waters. Chem. Geol. 23, 239-254.
+  mometer. Los Alamos Report LA-10806 MS. lOp.                              SILLITOE R. H. ( 1973) The tops and bottoms of porphyry copper
+KRUPP R. E. and SEWARD T. M. (1987) The Rotokawa geothermal                    deposits. Econ. Geol. 68, 799-815.
+  system, New Zealand: An active epithermal gold-depositing en-             STOFFREGEN R. E. ( 1985) Genesis of acid-sulfate alteration and Au-
+  vironment. Econ. Geol. 82, I 109-1129.                                      Cu-Ag mineralisation at Summitville, Colorado. Ph.D. thesis. Univ.
+LINDSAY T. W. (1980) Estimation of concentration quotients for                 of California, Berkeley, 205p.
+  ionic equilibria in high temperature water: The model substance           TAYLORS. R. (1964) Abundance of chemical elements in the con-
+  approach. Proc. Inti. Water Conf., Pittsburgh. pp. 284-294.                 tinental crust, a new table. Geochim. Cosmochim. Acta 28, 1273-
+LOWELL J.D. and GUILBERT J. M. (1970) Lateral and vertical al-                 1285.
+  teration-mineralisation zoning in porphyry ore deposits. Econ. Geol.      THOMPSON J. F. H., LESSMAN J. and THOMPSON A. J. B. (1986)The
+  65, 373-408.                                                                Temora gold-silver deposit: A newly recognised style of high sulfur
+MICHARD G. and FOUILLAC C. ( 1976) Remarques sur le thermometre               mineralisation in the Lower Paleozoic of Australia. Econ. Geo/.
+  Na-K-Ca. J. Volcano/. Geoth. Res. 1, 297-307.                               81, 732-738.
+MICHARD G. and ROEKENS E. (1983) Modelling of the chemical                  TRUESDELL A. H. (1975) Geochemical techniques in exploration.
+  composition of alkaline hot waters. Geothermics 12, 161-169.                Proc. 2nd UN Symp. on the Development and Use of Geothermal
+ORVILLE P.M. (1963) Alkali ion exchange between vapor and feldspar            Resources 1, 53-86.
+  phases. Amer. J. Sci. 261,201-237.                                        WALSHE J. L. (1986) A six-component chlorite solid solution model
+PAtES T. (1975) A systematic deviation from Na-K-Ca geother-                  and the conditions of chlorite formation in hydrothermal and geo-
+  mometer below 75•c and above 10- 4 atm Pco,. Geochim. Cos-                  thermal systems. Econ. Geol. 81, 68 I-70 3.
+  mochim. Acta 39, 541-544.                                                 WI-IJTE D. E. (1957) Magmatic, connate, and metamorphic waters.
+PETIT J. C., GIANANTONIO D. M., DRAN J. C., SCHOTT J. and BER-
+  NER R. A. (I 987) Mechanism of diopside dissolution from hydrogen
+                                                                              Geo/. Soc. Amer. Bzdl. 69, 1659-1682.
+  depth profiling. Nature 325, 705-707.                                     WHITE A. ( 1986) Chemical and Isotopic characteristics of fluids within
+POPE L. A., HAJASH A. and POPP R. K. ( 1987) An experimental                  the Baca geothermal reservoir, Valles Caldera, New Mexico. J.
+  investigation of quartz, Na-K, Na-K-Ca geothermometers and the              Geophys. Res. 91, 1855-1866.
+  effects of fluid composition. J. Volcano/. Geoth. Res. 31, 151-161.       WHITE D. E. (I 965) Saline waters of sedimentary rocks. In Fluids
+REED M. and SPYCHER N. (1984) Calculation of pH and mineral                   in Substoface Environments. Syrup. Amer. Assoc. of Petroleum
+  equilibria in hydrothermal waters with application to geother-              Geologists, pp. 342-366.
+

@@ -1,0 +1,53 @@
+{
+  "figure": "Figure 3",
+  "description": "Bang power estimates (MWe) on logarithmic scale",
+  "published_estimates": [
+    {
+      "label": "Tran Anh Vu et al. 2017\n(graphical; 40 l/s)",
+      "low": 3.0,
+      "high": 4.0,
+      "source": "Đề CƯƠNG NCKH.md; R5/ket-qua.md \"So với các đánh giá đã công bố\"",
+      "type": "range"
+    },
+    {
+      "label": "Nguyen Tien Hung et al. 2008\n(volumetric; 4.129 = 90% prob, 13.678 = 50% prob)",
+      "low": 4.129,
+      "high": 13.678,
+      "source": "R5/ket-qua.md table \"So với các đánh giá đã công bố\"",
+      "type": "range_prob"
+    },
+    {
+      "label": "Nguyen Thac Cuong & Nguyen Tuan Anh 2008\n(volumetric; base 120°C)",
+      "low": 22.0,
+      "high": 63.0,
+      "source": "R5/ket-qua.md table \"So với các đánh giá đã công bố\"",
+      "type": "range"
+    },
+    {
+      "label": "Tran Trong Thang & Nguyen Thac Cuong 2020\n(Muffler & Cataldi 1978)",
+      "low": 23.7,
+      "high": 23.7,
+      "source": "R5/ket-qua.md table \"So với các đánh giá đã công bố\"",
+      "type": "point"
+    }
+  ],
+  "group_monte_carlo": [
+    {
+      "label": "Bộ 1: Geophysical input\n(Monte Carlo, T0=25°C, 10% eff.)",
+      "p10": 14.8,
+      "p50": 29.7,
+      "p90": 53.2,
+      "source": "R5/ket-qua.md Monte Carlo table (T0=25°C)",
+      "color": "#1f77b4"
+    },
+    {
+      "label": "Bộ 2: Hung et al. 2008 params\n(Monte Carlo, T0=25°C, 10% eff.)",
+      "p10": 3.7,
+      "p50": 6.7,
+      "p90": 11.5,
+      "source": "R5/ket-qua.md Monte Carlo table (T0=25°C)",
+      "color": "#2ca02c"
+    }
+  ],
+  "notes": "Group series: Monte Carlo, seed 20261114, 100k runs, uniform sampling between the two cận, T0=25°C, 10% efficiency (nc=10%, F=95%). Narrowest interpretation: T0=25°C, matching the comparison \"Đặt cạnh nhau (T0 = 25 °C, Monte Carlo)\" in R5/ket-qua.md."
+}

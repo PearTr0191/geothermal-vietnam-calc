@@ -1,0 +1,19 @@
+cb,kich_ban,mau_giu,mau_co_nhiet_ke,phuong_thuc,med_P10,med_P50,med_P90,max_P10,max_P50,max_P90
+bỏ CO3 (chính),"chỉ giữ mẫu ""dùng""",11,10,cũ: chọn nhiệt kế rời rạc,111.83,117.65,125.97,141.04,141.86,154.38
+bỏ CO3 (chính),"chỉ giữ mẫu ""dùng""",11,10,"mới: Uniform([lo, hi]) gồm cation",114.74,119.19,123.93,134.90,142.50,151.46
+bỏ CO3 (chính),"chỉ giữ mẫu ""dùng""",11,9,"chỉ silica: Uniform([lo, hi]) thạch anh/chalcedony",117.17,122.26,127.80,136.85,144.30,151.87
+bỏ CO3 (chính),"giữ ""dùng"" và ""gắn cờ""",22,17,cũ: chọn nhiệt kế rời rạc,112.44,119.82,128.65,141.86,154.52,163.64
+bỏ CO3 (chính),"giữ ""dùng"" và ""gắn cờ""",22,17,"mới: Uniform([lo, hi]) gồm cation",116.38,120.64,125.13,142.77,151.46,160.34
+bỏ CO3 (chính),"giữ ""dùng"" và ""gắn cờ""",22,16,"chỉ silica: Uniform([lo, hi]) thạch anh/chalcedony",118.81,123.00,127.18,142.51,149.67,153.92
+có CO3 (bảng tính),"chỉ giữ mẫu ""dùng""",4,3,cũ: chọn nhiệt kế rời rạc,111.21,123.32,141.04,125.05,141.04,154.38
+có CO3 (bảng tính),"chỉ giữ mẫu ""dùng""",4,3,"mới: Uniform([lo, hi]) gồm cation",116.27,127.93,140.57,130.66,142.48,151.42
+có CO3 (bảng tính),"chỉ giữ mẫu ""dùng""",4,3,"chỉ silica: Uniform([lo, hi]) thạch anh/chalcedony",125.41,133.32,142.91,134.78,144.30,151.86
+có CO3 (bảng tính),"giữ ""dùng"" và ""gắn cờ""",11,10,cũ: chọn nhiệt kế rời rạc,116.05,126.46,134.83,141.86,155.42,163.64
+có CO3 (bảng tính),"giữ ""dùng"" và ""gắn cờ""",11,10,"mới: Uniform([lo, hi]) gồm cation",122.38,128.27,133.68,142.77,151.47,160.34
+có CO3 (bảng tính),"giữ ""dùng"" và ""gắn cờ""",11,10,"chỉ silica: Uniform([lo, hi]) thạch anh/chalcedony",124.77,130.10,134.59,142.49,149.62,153.91
+cột tác giả (Bảng 3),"chỉ giữ mẫu ""dùng""",5,4,cũ: chọn nhiệt kế rời rạc,111.06,122.53,135.04,128.62,141.86,148.47
+cột tác giả (Bảng 3),"chỉ giữ mẫu ""dùng""",5,4,"mới: Uniform([lo, hi]) gồm cation",116.85,124.01,131.22,126.78,135.74,144.72
+cột tác giả (Bảng 3),"chỉ giữ mẫu ""dùng""",5,4,"chỉ silica: Uniform([lo, hi]) thạch anh/chalcedony",120.57,126.79,132.66,129.98,137.90,145.89
+cột tác giả (Bảng 3),"giữ ""dùng"" và ""gắn cờ""",20,15,cũ: chọn nhiệt kế rời rạc,112.44,119.82,128.65,141.14,155.42,163.64
+cột tác giả (Bảng 3),"giữ ""dùng"" và ""gắn cờ""",20,15,"mới: Uniform([lo, hi]) gồm cation",116.38,120.66,125.16,139.98,149.95,160.30
+cột tác giả (Bảng 3),"giữ ""dùng"" và ""gắn cờ""",20,15,"chỉ silica: Uniform([lo, hi]) thạch anh/chalcedony",117.39,121.76,126.07,140.13,147.82,153.61

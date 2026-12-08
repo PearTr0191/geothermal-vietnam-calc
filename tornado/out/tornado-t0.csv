@@ -1,0 +1,8 @@
+set,T0_scenario,P50_MWth
+R5 bộ 1 (địa vật lý),T0 = 15 °C (USGS Circular 790),300.18
+R5 bộ 1 (địa vật lý),T0 = 25 °C (Hung et al. 2008),282.25
+R5 bộ 2 (Hung),T0 = 15 °C (USGS Circular 790),67.73
+R5 bộ 2 (Hung),T0 = 25 °C (Hung et al. 2008),63.44
+R6 (Quỳnh Phụ–Hưng Hà),T0 = 15 °C (USGS Circular 790),13.13
+R6 (Quỳnh Phụ–Hưng Hà),T0 = 23.4 °C (Doan et al. 2010),9.08
+R6 (Quỳnh Phụ–Hưng Hà),T0 = 27 °C (Tran & Nguyen 2020),7.31

@@ -1,0 +1,23 @@
+ten,gia_tri,don_vi,cach_tinh,nguon
+k_suy_ra,2.04,W/(m·K),q/G = 0.0836 W/m2 / 0.041 K/m,"thong-so.csv:q (tr. 296, Mục 2.2.4, thân bài); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+k_suy_ra_q_tom_tat,2.03,W/(m·K),q/G = 0.0834 W/m2 / 0.041 K/m,"thong-so.csv:q_tom_tat (tr. 289, Abstract); thong-so.csv:G_tom_tat (tr. 289, Abstract)"
+k_bai,2.10,W/(m·K),chép từ bài,"thong-so.csv:k_bai (tr. 296, Mục 2.2.4, thân bài)"
+lech_k_suy_ra_so_k_bai,-2.9,%,(k_suy_ra - k_bai)/k_bai*100,tính
+q_tu_k_bai_nhan_G,86.1,mW/m2,k_bai*G (kiểm ngược),"thong-so.csv:k_bai (tr. 296, Mục 2.2.4, thân bài); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+G_doc_hinh8_80_240m,4.06,°C/100 m,"(T240-T80)/160 m, đường 09/05/2015","thong-so.csv:T_log2015_80m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu 80 m); thong-so.csv:T_log2015_240m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu 240 m (điểm sâu nhất trên đồ thị))"
+G_doc_hinh8_10_240m,3.39,°C/100 m,"(T240-T10)/230 m, đường 09/05/2015","thong-so.csv:T_log2015_10m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu khoảng 10 m); thong-so.csv:T_log2015_240m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu 240 m (điểm sâu nhất trên đồ thị))"
+G_doc_hinh8_log2015_10_80m,1.86,°C/100 m,"(T80-T10)/70 m, đường 09/05/2015","thong-so.csv:T_log2015_10m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu khoảng 10 m); thong-so.csv:T_log2015_80m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu 80 m)"
+G_doc_hinh8_log2014_0_80m,0.62,°C/100 m,"(T80-T0)/80 m, đường 24/11/2014","thong-so.csv:T_log2014_0m (tr. 298, Hình 8, chuỗi thoi đen (24 Nov-2014), độ sâu 0 m); thong-so.csv:T_log2014_80m (tr. 298, Hình 8, chuỗi thoi đen (24 Nov-2014), độ sâu 80 m)"
+G_doc_hinh8_log2014_80_200m,2.33,°C/100 m,"(T200-T80)/120 m, đường 24/11/2014","thong-so.csv:T_log2014_80m (tr. 298, Hình 8, chuỗi thoi đen (24 Nov-2014), độ sâu 80 m); thong-so.csv:T_log2014_200m (tr. 298, Hình 8, chuỗi thoi đen (24 Nov-2014), độ sâu 200 m – điểm sâu nhất của chuỗi này)"
+z_TR167_Ts_T_log2014_0m,3.40,km,"(167.0 - 27.8) °C / 0.041 K/m; Ts chính: đầu giếng, đường 24/11/2014","thong-so.csv:TR_min (tr. 289, Abstract); thong-so.csv:T_log2014_0m (tr. 298, Hình 8, chuỗi thoi đen (24 Nov-2014), độ sâu 0 m); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+z_TR200_Ts_T_log2014_0m,4.20,km,"(200.0 - 27.8) °C / 0.041 K/m; Ts chính: đầu giếng, đường 24/11/2014","thong-so.csv:TR_max (tr. 289, Abstract); thong-so.csv:T_log2014_0m (tr. 298, Hình 8, chuỗi thoi đen (24 Nov-2014), độ sâu 0 m); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+z_TR167_Ts_T_log2015_10m,3.42,km,"(167.0 - 26.7) °C / 0.041 K/m; Ts độ nhạy: ~10 m, đường 09/05/2015","thong-so.csv:TR_min (tr. 289, Abstract); thong-so.csv:T_log2015_10m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu khoảng 10 m); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+z_TR200_Ts_T_log2015_10m,4.23,km,"(200.0 - 26.7) °C / 0.041 K/m; Ts độ nhạy: ~10 m, đường 09/05/2015","thong-so.csv:TR_max (tr. 289, Abstract); thong-so.csv:T_log2015_10m (tr. 298, Hình 8, chuỗi dấu cộng xám (09 May-2015), độ sâu khoảng 10 m); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+z_TR167_Ts_T_nuoc_M1_LK1,3.41,km,(167.0 - 27.1) °C / 0.041 K/m; Ts độ nhạy: nhiệt độ mẫu nước giếng LK1 (Bảng 2),"thong-so.csv:TR_min (tr. 289, Abstract); thong-so.csv:T_nuoc_M1_LK1 (tr. 301, Đọc từ Bảng 2 (Phụ lục), tr. 301, dòng M1, cột 'Temperature (oC)'; cùng số ở Bảng 3, tr. 302); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+z_TR200_Ts_T_nuoc_M1_LK1,4.22,km,(200.0 - 27.1) °C / 0.041 K/m; Ts độ nhạy: nhiệt độ mẫu nước giếng LK1 (Bảng 2),"thong-so.csv:TR_max (tr. 289, Abstract); thong-so.csv:T_nuoc_M1_LK1 (tr. 301, Đọc từ Bảng 2 (Phụ lục), tr. 301, dòng M1, cột 'Temperature (oC)'; cùng số ở Bảng 3, tr. 302); thong-so.csv:G (tr. 296, Mục 2.2.4, thân bài)"
+lech_k_so_ke_hoach,2.0,%,(k - 2.0)/2.0*100,CLAUDE.md mục R4
+lech_z_min_so_ke_hoach,-0.10,km,"z(167, Ts chính) - 3.5",CLAUDE.md mục R4
+lech_z_max_so_ke_hoach,-0.10,km,"z(200, Ts chính) - 4.3",CLAUDE.md mục R4
+Ts_ngam_trong_z_ke_hoach_min,23.5,°C,TR_min - 3.5 km*G (tính ngược),CLAUDE.md mục R4; tính
+Ts_ngam_trong_z_ke_hoach_max,23.7,°C,TR_max - 4.3 km*G (tính ngược),CLAUDE.md mục R4; tính
+G_trung_binh_ngam_mo_hinh_bai,5.74,°C/100 m,(200 - Ts chính)/3 km,"thong-so.csv:do_sau_mo_hinh_200C (tr. 297, Mục 2.2.4; Hình 9)"

@@ -1,0 +1,38 @@
+{
+  "figure": "Figure 4",
+  "description": "Modeled MWth vs natural heat flow (log scale)",
+  "model_mwth": [
+    {
+      "label": "Bộ 1: Geophysical input\n(Monte Carlo, T0=25°C)",
+      "p10": 141.1,
+      "p50": 282.2,
+      "p90": 505.8,
+      "source": "R7/ket-qua-r7.md §A Table, row \"Công suất nhiệt TB (MWth)\" (T0=25°C)",
+      "color": "#1f77b4"
+    },
+    {
+      "label": "Bộ 2: Hung et al. 2008 params\n(Monte Carlo, T0=25°C)",
+      "p10": 34.9,
+      "p50": 63.4,
+      "p90": 109.7,
+      "source": "R7/ket-qua-r7.md §A Table, row \"Công suất nhiệt TB (MWth)\" (T0=25°C)",
+      "color": "#2ca02c"
+    }
+  ],
+  "natural_heat_flow": [
+    {
+      "label": "Natural: 40 l/s, Tsp=105°C, T0=25°C",
+      "value": 12.8,
+      "source": "R7/ket-qua-r7.md §E table (ṁ=40 l/s)"
+    },
+    {
+      "label": "Natural: 50 l/s, Tsp=105°C, T0=25°C",
+      "value": 16.0,
+      "source": "R7/ket-qua-r7.md §E table (ṁ=50 l/s)"
+    }
+  ],
+  "qphh_actual_use_mwth": 0.53,
+  "qphh_model_p50_mwth": 9.1,
+  "qphh_model_p50_t0": 23.4,
+  "notes": "Model MWth: R7/ket-qua-r7.md §A Table, row \"Công suất nhiệt TB (MWth)\", Monte Carlo, seed 20261114, 100k runs, T0=25°C. Natural flow: R7/ket-qua-r7.md §E (ṁ·(h(Tsp)−h(T0)), Tsp=105°C, upper bound, T0=25°C only, no surface spring temperature). QPHH actual use (0.53 MWth): direct-use in Thái Bình, Tran & Nguyen 2020. QPHH model P50 (9.1 MWth, T0=23.4°C): R6/ket-qua.md."
+}
