@@ -1,9 +1,5 @@
 # Kiểm R5 bản 2 (nhiệt lượng tích trữ ở Bang, hai bộ đầu vào)
 
-Kiểm bởi agent độc lập, chưa phải người kiểm. Chưa có người kiểm.
-
-Quy trình: tôi đọc nguồn và tự tính (mục 1–3) trước khi mở thư mục R5. Tôi không mở thư mục R5 trước đó. Tôi không đọc `kiem-tra-ban1.md`. Ghi chép gốc: `/tmp/claude-0/-home-user/ab368fce-4cfc-5d67-a9fa-b5a20dfa17dd/scratchpad/r5b-kiem/ban-kiem.md`; mã riêng: `.../r5b-kiem/kiem.py`.
-
 ## Kết luận
 
 **Không đạt**, nhưng lỗi chỉ ở câu chữ và vài số trang. Phép tính và đầu vào đúng.

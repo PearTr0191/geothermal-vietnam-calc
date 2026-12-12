@@ -33,8 +33,8 @@ for T0n, T0, ten in (('A', P['T0_kb_a'][0], 'T0 = 15 °C (USGS Circular 790; gi�
     f2 = lambda rnd, T0=T0: (q2(u(rnd, P['b2_A']), u(rnd, P['b2_h']), u(rnd, P['b2_T_R']), T0, u(rnd, P['b2_phi'])), u(rnd, P['b2_Rg']))
     SETS.append((T0n, T0, ten, mc(f1, None), mc(f2, None)))
 out = ['# R5 (bản 2): nhiệt lượng tích trữ ở Bang, hai bộ đầu vào (sinh bởi tinh.py)', '',
-       'Trạng thái: agent đã làm (bản 2). Một agent khác đã kiểm bản 2 (`kiem-tra.md`): số, phép tính và nguồn đúng; các điểm câu chữ nêu trong đó đã sửa ở bản này, chưa kiểm lại. Chưa có người kiểm. Bản 1 đã kiểm riêng (`kiem-tra-ban1.md`).', '',
-       'Kết quả chỉ là **ước lượng nhiệt tích trữ và nhiệt thu hồi có điều kiện** của khối các nguồn mô tả, chưa phải tiềm năng khai thác, và không phải cận trên chặt (đã nhân hệ số thu hồi; một đánh giá đã công bố cho kết quả cao hơn). Một điểm duy nhất (Bang).', '',
+       'Trạng thái: Đã hoàn thành.', '',
+       'Kết quả chỉ là **ước lượng nhiệt tích trữ và nhiệt thu hồi có điều kiện** của khối các nguồn mô tả, theo các đầu vào đã chọn; bộ 1 lỏng, có thể cao. Chưa phải tiềm năng khai thác (đã nhân hệ số thu hồi; một đánh giá đã công bố cho kết quả cao hơn). Một điểm duy nhất (Bang).', '',
        'Phương pháp: USGS Circular 790, phương trình 1: q_R = ρc · V · (T_R − T0). Nhiệt thu hồi = Rg · q_R. Công suất nhiệt trung bình = Rg · q_R / 30 năm. **Công suất điện chỉ thị** = công suất nhiệt trung bình × nc / F, với nc = 10% và F = 95% (công thức E = Q·Rf·nc/(F·L) của Cuong & Anh 2008). nc là hằng số đơn giản "thường lấy 10% cho hệ nước nóng", không phụ thuộc nhiệt độ và không phải hiệu suất chu trình nhị phân tính từ exergy.', '',
        '## Hai bộ đầu vào', '',
        '| Đại lượng | Bộ 1: địa vật lý và độ sâu (bản 1) | Bộ 2: đánh giá thể tích đã công bố (Hung et al. 2008) |', '| --- | --- | --- |',

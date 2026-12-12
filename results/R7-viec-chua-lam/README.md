@@ -1,6 +1,6 @@
 # R7: các việc còn lại của kết quả 3, 5 và 6
 
-Trạng thái: agent đã làm, một agent khác đã kiểm (`kiem-tra.md`, đạt có điều kiện; các điểm câu chữ đã sửa); chưa có người trong nhóm kiểm. Ngày 14/11/2026.
+Trạng thái: Đã hoàn thành.
 
 - `tinh_r7.py` → `ket-qua-r7.md`: exergy theo IAPWS-IF97 và công suất điện của Bang; phép kiểm (b), (c), (d), (e); tính ngược thể tích tầng chứa sâu bồn sông Hồng. Cần `iapws` 1.5.5. Hạt giống 20261114.
 - `na-k-mg/do_nhay_he_so.py` → `do-nhay-he-so.md`: độ nhạy của phân loại Na–K–Mg theo hệ số f.

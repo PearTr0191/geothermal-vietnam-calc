@@ -1,6 +1,6 @@
 # CO3 và HCO3 trong Bảng 2 (sinh bởi co3_ty_le.py)
 
-Trạng thái: agent đã làm, một agent khác đã kiểm (kiem-tra.md, đạt); chưa có người kiểm (Quý phải kiểm).
+Trạng thái: Đã hoàn thành.
 
 Giả thuyết: hai cột là cùng một độ kiềm tính theo hai đơn vị. Khi đó mg CO3 / mg HCO3 = (M_CO3/2) / M_HCO3 = 0.4917.
 

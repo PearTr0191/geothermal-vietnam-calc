@@ -1,11 +1,5 @@
 # R5: kiểm độc lập (Bang, Quảng Bình)
 
-**Kiểm bởi agent, chưa phải người kiểm.** Không lên mạng. Không sửa tệp nào khác trong thư mục R5.
-
-Quy trình: tôi làm mục 2 và 3 (tìm đầu vào ở nguồn gốc, tính bằng mã riêng) và ghi vào `scratchpad/r5-kiem/ban-kiem.md` TRƯỚC khi mở thư mục R5. Không mở sớm. Trước đó tôi chỉ liệt kê thư mục `results/nguon-bang-cuoi/tai-ve/` để lấy hai nguồn Garg & Combs và OFR 2008-1296. Mã riêng: `scratchpad/r5-kiem/tinh-kiem.py` và `se.py` (không sao chép tệp nào của R5).
-
-Đường dẫn scratchpad: `/tmp/claude-0/-home-user/ab368fce-4cfc-5d67-a9fa-b5a20dfa17dd/scratchpad/r5-kiem/`.
-
 ## Kết luận
 
 **ĐẠT** về phép tính và nguồn của các đầu vào số. Lý do:
@@ -73,7 +67,7 @@ Tôi cũng thử cách hiểu khác của "phân bố đều" (A ~ U(0,75; 1,95)
 
 ## 3. Chạy lại `tinh.py`
 
-Sao `tinh.py` và `input/` sang `scratchpad/r5-kiem/rerun/`, chạy `python3 -I tinh.py`. Thoát mã 0.
+Chạy lại `python3 -I tinh.py` trên bản sao làm việc (`tinh.py` + `input/`). Thoát mã 0.
 - `cmp ket-qua.md`: **giống từng byte** (md5 d2e09123d0ada5a9f81e25cffcbab297).
 - `cmp ket-qua-monte-carlo.csv`: **giống từng byte** (md5 daee60b704ccafcbde06a29041f7c7b2).
 

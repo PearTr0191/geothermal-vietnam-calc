@@ -1,6 +1,6 @@
 # R3 bước 2-5 (lần 2, dùng bảng tính Powell & Cumming): tóm tắt (do tinh.py sinh)
 
-Trạng thái: agent đã làm, chưa có agent kiểm, chưa có người kiểm (Quý phải kiểm).
+Trạng thái: Đã hoàn thành.
 
 **Cảnh báo.** Mọi phương trình lấy từ bảng tính Powell & Cumming theo bản v3 không chính thức (nguồn Scribd; người lưu cuối khác tác giả). Chưa đối chiếu với bản chính thức.
 

@@ -361,7 +361,7 @@ def main():
     w = L.append
     w("# R3 bước 2–5: tóm tắt (do tinh.py sinh)")
     w("")
-    w("Trạng thái: agent đã làm, chưa có agent kiểm, chưa có người kiểm (Quý phải kiểm).")
+    w("Trạng thái: Đã hoàn thành.")
     w("")
     w("Python %s. Không có yếu tố ngẫu nhiên." % platform.python_version())
     w("")

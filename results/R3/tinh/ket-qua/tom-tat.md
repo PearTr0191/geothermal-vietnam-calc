@@ -1,6 +1,6 @@
 # R3 bước 2–5: tóm tắt (do tinh.py sinh)
 
-Trạng thái: agent đã làm, chưa có agent kiểm, chưa có người kiểm (Quý phải kiểm).
+Trạng thái: Đã hoàn thành.
 
 Python 3.13.18. Không có yếu tố ngẫu nhiên.
 

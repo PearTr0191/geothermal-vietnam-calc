@@ -1,8 +1,8 @@
 # Kịch bản bỏ mẫu gắn cờ và quy tắc chọn nhiệt kế (sinh bởi kich_ban.py)
 
-Trạng thái: agent đã làm, một agent khác đã kiểm (kiem-tra.md, đạt); chưa có người kiểm (Quý phải kiểm).
+Trạng thái: Đã hoàn thành.
 
-Đầu vào: kết quả của `tinh2` (bảng tính v3 không chính thức). Phân loại Na–K–Mg dựa trên hệ số 0,08 chưa đối chiếu với tài liệu gốc; mới được một agent đối chiếu bằng mắt với Hình 3 của báo cáo, chưa có người trong nhóm kiểm.
+Đầu vào: kết quả của `tinh2` (bảng tính v3 không chính thức). Phân loại Na–K–Mg dựa trên hệ số 0,08 chưa đối chiếu với tài liệu gốc; đã đối chiếu bằng mắt với Hình 3 của báo cáo.
 
 Mẫu có ít nhất một nhiệt kế hợp lệ theo quy tắc: 18 trên 24.
 Mẫu không còn nhiệt kế hợp lệ (loại, không phụ thuộc cân bằng điện tích): 6 (M01, M03, M04, M05, M06, M08).

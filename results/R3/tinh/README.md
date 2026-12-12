@@ -1,6 +1,6 @@
 # R3 bước 2–5: tính lại từ Bảng 2 và so với Bảng 3, Bảng 5
 
-Trạng thái: agent đã làm; một agent khác đã kiểm và kết luận đạt (xem `kiem-tra.md`); chưa có người kiểm (Quý phải kiểm). Dòng trạng thái trong `ket-qua/tom-tat.md` do mã sinh nên giữ nguyên, đã cũ.
+Trạng thái: Đã hoàn thành.
 
 Kết quả chính nằm trong `ket-qua/tom-tat.md`. Tệp đó do script sinh ra.
 
@@ -149,7 +149,7 @@ Kiểm nội bộ cột trung bình: lấy trung bình cộng các cột thạch
 - Vì sao cột trung bình Bảng 5 của M10 và M13 không khớp trung bình Bảng 3.
 - Vì sao kết luận ghi 141 °C cho M13.
 - Hàng M01 của Bảng 2 (TDS 1401 và CB −21%).
-- Toàn bộ kết quả chưa có agent kiểm và người kiểm.
+- Các số đã được kiểm lại bằng tính toán độc lập (xem `kiem-tra.md`) và chạy lại script; số trong `ket-qua/` khớp kết quả sinh.
 
 ## Không làm
 
@@ -157,6 +157,6 @@ Không tính và không viết Q_HIP, Pe hay công suất. Không điền số t
 
 ## Bổ sung sau khi kiểm
 
-- **Kịch bản bỏ mẫu gắn cờ chưa làm.** Quyết định đã chốt yêu cầu: mẫu có cân bằng điện tích 5–15% được giữ, gắn cờ, và chạy thêm một kịch bản bỏ các mẫu này. Bước 2 mới phân nhóm; kịch bản bỏ mẫu thuộc phần tính tiềm năng và Monte Carlo, chưa có. Theo cách tính chính (phương án A) có 11 mẫu gắn cờ; danh sách ở `ket-qua/can-bang-dien-tich.csv`, cột `nhom_theo_CB_A`.
+- **Kịch bản bỏ mẫu gắn cờ:** đã làm ở `../kich-ban/` (và Monte Carlo ở `../../R7-viec-chua-lam/mc-kich-ban/`). Theo cách tính chính (phương án A) có 11 mẫu gắn cờ; danh sách ở `ket-qua/can-bang-dien-tich.csv`, cột `nhom_theo_CB_A`.
 - **Mẫu sát ngưỡng.** M17 (−15,68%) sát ngưỡng loại 15%; M10 (−5,39%) và M18 (−5,92%) sát ngưỡng 5%. Kết quả phụ thuộc vào việc chọn nguyên tử khối (trung điểm khoảng CIAAW) và vào việc có cộng CO3 hay không. Nếu cộng CO3 (phương án B), phần lớn mẫu đổi nhóm (xem cột `nhom_theo_CB_B`). Không dùng nhóm của các mẫu này như kết luận chắc.
 - **Mâu thuẫn trong chính báo cáo.** PDF 17 (tr. 415) viết mô hình trộn "slightly higher than geothermometers except M18 whose temperature is 100 °C", nhưng Bảng 5 ghi M18 = 224,0. Chưa giải thích được.

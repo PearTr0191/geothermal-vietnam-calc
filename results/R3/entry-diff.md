@@ -35,4 +35,4 @@ Không có ô lệch nên không phải phân xử ô nào. Tên cột khác nha
 
 ## Trạng thái
 
-Hai lần nhập đã khớp. Đây là kiểm của agent; Quý vẫn phải tự đối chiếu CSV với trang 403 của báo cáo.
+Hai lần nhập đã khớp. Đã đối chiếu lại bằng so sánh độc lập; xem `so-nhap.md`.

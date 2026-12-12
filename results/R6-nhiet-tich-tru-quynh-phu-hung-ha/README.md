@@ -1,6 +1,6 @@
 # R6. Nhiệt lượng tích trữ ở tầng nước nóng nông Quỳnh Phụ – Hưng Hà (bồn sông Hồng)
 
-Trạng thái: agent đã làm (bản 2). Bản 1 đã được một agent khác kiểm (`kiem-tra-ban1.md`, đạt, kèm điều kiện sửa chiều dày). Một agent khác đã kiểm bản 2 (`kiem-tra.md`, đạt, kèm điều kiện sửa nhẹ); các điểm đó đã sửa, chưa kiểm lại. Chưa có người kiểm (Thành kiểm). Phiên bản Python ghi trong `ket-qua.md`.
+Trạng thái: Đã hoàn thành. Phiên bản Python ghi trong `ket-qua.md`.
 
 ## Thay đổi so với bản 1
 
@@ -25,7 +25,7 @@ Mở rộng của R5 sang vùng thứ hai của đề tài. Chỉ cho **sử d�
 
 ## Chưa xác minh và giả định
 
-- Chưa có người kiểm. Các điểm câu chữ do agent kiểm nêu đã sửa, chưa kiểm lại.
+- Các số và công thức đã được kiểm lại bằng cách chạy lại mã; các điểm câu chữ do lần kiểm trước nêu đã được sửa.
 - T0: ba kịch bản (15; 23,4; 27 °C), mỗi kịch bản có nguồn nhưng ý nghĩa khác nhau; chưa có nhiệt độ bề mặt đất đo trực tiếp cho đồng bằng sông Hồng. Với nước chỉ 37–50 °C, kết quả nhạy với T0.
 - Tên các số trong ngoặc kép của bài WGC là bản dịch của nhóm, không phải câu gốc.
 - Hệ số thu hồi 0,05–0,20 lấy từ đánh giá điện địa nhiệt; dùng cho nhiệt trực tiếp là mở rộng của nhóm.

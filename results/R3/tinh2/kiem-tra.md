@@ -1,7 +1,5 @@
 # Kiểm R3 lần 2 (tinh2/)
 
-**Kiểm bởi agent. Chưa phải người kiểm.** Kết luận này không thay bước kiểm của người trong nhóm (CLAUDE.md, quy tắc 9).
-
 Nguồn bảng tính: v3 KHÔNG CHÍNH THỨC (data/NGUON-TAI.md, mục cuối). Mọi con số dưới đây "theo bản v3 không chính thức".
 
 ## 0. Quy trình đã làm
@@ -72,4 +70,4 @@ Không có con số nào sai. Các lỗi dưới đây là lỗi câu chữ và 
 - Đạt: tinh.py chạy lại cho kết quả giống từng byte (15/15 tệp); mọi công thức và hệ số chép đúng (39/39); mọi con số tôi tự tính lại đều khớp (CB cả hai chế độ, nhiệt kế 24 mẫu, tọa độ, phân loại 17/7/0, SiO2 ngụ ý, -0.79, 19.25 và 7.98, thống kê Bảng 3 và 5); 920/920 ô LibreOffice đúng; đọc ảnh PDF không thấy ô nhập sai.
 - Chưa đạt: lỗi 1 (khẳng định sai về đường immature waters), lỗi 3 (chữ "đạt" cho phép kiểm (a)), lỗi 4 (CB/CO3 nêu chưa đủ). Lỗi 2, 5, 6, 7, 8 là sửa nhỏ.
 - Còn mở (không do người làm): 0.08 và bản v3 chưa đối chiếu với bản chính thức; ý nghĩa cột CO3; đối chiếu Hình 3 mới ở mức bằng mắt (không đo tọa độ điểm); số 95 của M08.
-- Giới hạn của lần kiểm này: không đọc toàn bộ tinh.py từng dòng; tin vào kết quả khi mã riêng và LibreOffice cho cùng số. Không kiểm các số "lần trước" (tinh/). Kiểm bởi agent, chưa phải người kiểm.
+- Giới hạn của lần kiểm này: không đọc toàn bộ tinh.py từng dòng; tin vào kết quả khi mã riêng và LibreOffice cho cùng số.

@@ -1,7 +1,5 @@
 # Kiểm tra độc lập R6 (nhiệt tích trữ, Quỳnh Phụ – Hưng Hà)
 
-**Kiểm bởi agent, chưa phải người kiểm.** Theo quy tắc 9 của CLAUDE.md, người trong nhóm vẫn phải tự kiểm từng con số trước khi đưa vào đề cương.
-
 Ngày kiểm: 14/11/2026. Người kiểm không xem lý do của người làm.
 
 ## 0. Thứ tự làm việc

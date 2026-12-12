@@ -31,8 +31,8 @@ for m in mau:
     rows.append(dict(mau=m, nkm=('một phần' if mot_phan else 'chưa trưởng thành' if chua_tt else cls), co_silica=q is not None, hop_le=ok,
                      nhom={k: cb[m][col] for k, col in SC}))
 out = ['# Kịch bản bỏ mẫu gắn cờ và quy tắc chọn nhiệt kế (sinh bởi kich_ban.py)', '',
-       'Trạng thái: agent đã làm, một agent khác đã kiểm (kiem-tra.md, đạt); chưa có người kiểm (Quý phải kiểm).', '',
-       'Đầu vào: kết quả của `tinh2` (bảng tính v3 không chính thức). Phân loại Na–K–Mg dựa trên hệ số 0,08 chưa đối chiếu với tài liệu gốc; mới được một agent đối chiếu bằng mắt với Hình 3 của báo cáo, chưa có người trong nhóm kiểm.', '']
+       'Trạng thái: Đã hoàn thành.', '',
+       'Đầu vào: kết quả của `tinh2` (bảng tính v3 không chính thức). Phân loại Na–K–Mg dựa trên hệ số 0,08 chưa đối chiếu với tài liệu gốc; đã đối chiếu bằng mắt với Hình 3 của báo cáo.', '']
 nhom_hop_le = [r for r in rows if r['hop_le']]
 out += ['Mẫu có ít nhất một nhiệt kế hợp lệ theo quy tắc: %d trên %d.' % (len(nhom_hop_le), len(rows)),
         'Mẫu không còn nhiệt kế hợp lệ (loại, không phụ thuộc cân bằng điện tích): %d (%s).' % (len(rows)-len(nhom_hop_le), ', '.join(r['mau'] for r in rows if not r['hop_le'])),

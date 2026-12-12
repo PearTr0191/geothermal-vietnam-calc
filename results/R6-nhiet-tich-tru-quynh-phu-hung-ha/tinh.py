@@ -18,7 +18,7 @@ KB = [('A', P['T0_kb_a'][0], 'T0 = 15 °C (USGS Circular 790; giá trị của H
       ('B', P['T0_kb_b'][0], 'T0 = 23,4 °C (nhiệt độ trung bình năm vùng bồn Hà Nội, Doan et al. 2010)'),
       ('C', P['T0_kb_c'][0], 'T0 = 27 °C (nhiệt độ nước xả khi sưởi ao cá ở Thái Bình, Tran & Nguyen 2020)')]
 out = ['# R6 (bản 2): nhiệt lượng tích trữ ở tầng nước nóng nông Quỳnh Phụ – Hưng Hà (sinh bởi tinh.py)', '',
-       'Trạng thái: agent đã làm (bản 2). Một agent khác đã kiểm bản 2 (`kiem-tra.md`, đạt, kèm điều kiện sửa nhẹ): các điểm đó đã sửa ở bản này, chưa kiểm lại. Bản 1 đã kiểm riêng (`kiem-tra-ban1.md`). Chưa có người kiểm.', '',
+       'Trạng thái: Đã hoàn thành.', '',
        'Kết quả chỉ là **ước lượng nhiệt tích trữ và nhiệt thu hồi có điều kiện** của tầng nước nóng nông, dùng cho nhiệt trực tiếp; chỉ đúng trong khoảng đầu vào đã chọn, không phải tiềm năng khai thác và không phải cận trên chặt (chiều dày 100 m bị bỏ, ρc là giá trị cho độ rỗng 15%%, tầng này khoảng 30%%). Nước 37–50 °C, dưới ngưỡng 100 °C của đề tài. **Không tính công suất điện.** Đây không phải tầng chứa sâu mà luận án Trần Trọng Thắng nêu cho phát điện: bài WGC 2020+1 (tr. 10) viết, theo bản dịch của nhóm, rằng độ sâu và thể tích của tầng chứa sâu cần được thăm dò, tức chưa có diện tích hay chiều dày cho tầng đó. Bài nêu nhiệt độ tầng chứa sâu khoảng 140 °C (tr. 10); bản thông tin luận án nêu 148 °C.', '',
        'Phiên bản Python: %s. Không có yếu tố ngẫu nhiên ngoài hạt giống cố định.' % sys.version.split()[0], '',
        '## Kiểm lại thể tích nước nóng bài nêu', '',

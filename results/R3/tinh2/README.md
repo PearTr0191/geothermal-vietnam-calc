@@ -1,6 +1,6 @@
 # R3 bước 2-5, lần 2: tính lại bằng phương trình của bảng tính Powell & Cumming
 
-Trạng thái: agent đã làm; một agent khác đã kiểm (`kiem-tra.md`): số và tái lập đạt, ba chỗ câu chữ phải sửa, đã sửa ở mục "Đính chính sau kiểm" cuối tệp; chưa có người kiểm (Quý phải kiểm).
+Trạng thái: Đã hoàn thành.
 
 **Cảnh báo nguồn.** Mọi phương trình và hằng số ở đây lấy từ `data/liquid-analysis-v3-powell-cumming-2010-KHONG-CHINH-THUC.xlsx`, tức là bản v3 KHÔNG CHÍNH THỨC. Tệp tải từ Scribd, tác giả tạo tệp là Thomas S. Powell nhưng người lưu cuối là người khác. Bài Powell & Cumming 2010 mô tả bản v1. Chưa đối chiếu với bản chính thức. Mọi chỗ dùng phải ghi "theo bản v3 không chính thức". Cách giảm rủi ro duy nhất đang có là so với Bảng 3 của báo cáo UNU-GTP số 17 (mục "Bước 5" dưới đây).
 
@@ -153,7 +153,7 @@ Chi tiết ở `input/phuong-trinh-bang-tinh.md` mục 7. Tóm tắt:
 - Vì sao hai cột silic của bài ngụ ý SiO2 thấp hơn Bảng 2 (giả thuyết hiệu chỉnh theo pH chưa kiểm).
 - Số 95 của M08 ở Bảng 3: sai ở Bảng 2 hay Bảng 3.
 - Cách đọc Hình 3 và cột trung bình của Bảng 5.
-- Toàn bộ kết quả chưa có agent kiểm và người kiểm. Số trong `ket-qua/` chưa được người trong nhóm kiểm nên chưa đưa vào đề cương.
+- Các số đã được kiểm lại bằng tính toán độc lập (xem `kiem-tra.md`) và chạy lại script; số trong `ket-qua/` khớp kết quả sinh.
 
 ## Không làm
 

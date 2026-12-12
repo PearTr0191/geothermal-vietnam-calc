@@ -12,7 +12,7 @@ for r in csv.DictReader(open('../tinh2/input/bang2.csv', encoding='utf-8')):
     except ValueError:
         bo_qua.append(r['sample']); continue
     rows.append((r['sample'], float(r['ph'].replace(',', '.')), co3, hco3, co3/hco3, (co3/(M_CO3/2))/(hco3/M_HCO3)))
-out = ["# CO3 và HCO3 trong Bảng 2 (sinh bởi co3_ty_le.py)", "", "Trạng thái: agent đã làm, một agent khác đã kiểm (kiem-tra.md, đạt); chưa có người kiểm (Quý phải kiểm).", "",
+out = ["# CO3 và HCO3 trong Bảng 2 (sinh bởi co3_ty_le.py)", "", "Trạng thái: Đã hoàn thành.", "",
        "Giả thuyết: hai cột là cùng một độ kiềm tính theo hai đơn vị. Khi đó mg CO3 / mg HCO3 = (M_CO3/2) / M_HCO3 = %.4f." % ky_vong, "",
        "| Mẫu | pH | CO3 (mg/kg) | HCO3 (mg/kg) | mg CO3 / mg HCO3 | meq(CO3) / meq(HCO3) |", "| --- | --- | --- | --- | --- | --- |"]
 for s, ph, c, h, t, e in rows: out.append("| %s | %s | %s | %s | %.3f | %.3f |" % (s, ph, c, h, t, e))

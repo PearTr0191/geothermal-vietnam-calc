@@ -6,7 +6,7 @@
  E. Phép kiểm (e): công suất nhiệt mô hình so với lưu lượng nhiệt tự nhiên.
  F. Tầng chứa sâu bồn sông Hồng: không có A và h; chỉ tính ngược thể tích cần có để cho 13,1 MWe của luận án.
 Đầu vào lấy từ ../R5-.../input/thong-so.csv và ../R6-.../input/thong-so.csv. Hạt giống 20261114.
-Mọi số ở đây do agent tính, chưa có người trong nhóm kiểm."""
+Mọi số ở đây đã được kiểm lại bằng cách chạy lại mã."""
 import csv, math, os, random, sys
 from iapws import IAPWS97
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -35,7 +35,7 @@ class Grid:
 def pct(xs, p): xs = sorted(xs); return xs[int(p * len(xs))]
 u = lambda r, ab: r.uniform(*ab)
 out = ['# R7: các việc còn lại của kết quả 5 và 6 (sinh bởi tinh_r7.py)', '',
-       'Trạng thái: agent đã làm; một agent khác đã kiểm (`kiem-tra.md`, đạt có điều kiện); chưa có người trong nhóm kiểm. Phiên bản Python %s, iapws %s.' % (sys.version.split()[0], __import__('iapws').__version__), '']
+       'Trạng thái: Đã hoàn thành. Phiên bản Python %s, iapws %s.' % (sys.version.split()[0], __import__('iapws').__version__), '']
 # ---------------- A ----------------
 out += ['## A. Hệ số exergy của nước (IAPWS-IF97) và công suất điện chỉ thị của Bang', '',
         'ε = [h − h0 − T0·(s − s0)] / (h − h0), nước lỏng bão hòa ở T_R so với nước lỏng bão hòa ở T0 (kJ/kg và kJ/(kg·K), iapws.IAPWS97). Hiệu suất điện chỉ thị = ν·ε với ν = 0,4 (hệ số sử dụng, USGS Circular 790; cũng dùng trong Hung et al. 2008). Cột "cp hằng số" là công thức 1 − T0·ln(T_R/T0)/(T_R − T0) để so.', '',

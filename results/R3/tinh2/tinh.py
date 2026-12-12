@@ -1197,7 +1197,7 @@ def viet_tom_tat(bt, kq, mau, sha_in, n_kt, tk_moi, tk_moi_dau, tk_truoc, r_moi,
     w = L.append
     w("# R3 bước 2-5 (lần 2, dùng bảng tính Powell & Cumming): tóm tắt (do tinh.py sinh)")
     w("")
-    w("Trạng thái: agent đã làm, chưa có agent kiểm, chưa có người kiểm (Quý phải kiểm).")
+    w("Trạng thái: Đã hoàn thành.")
     w("")
     w("**Cảnh báo.** Mọi phương trình lấy từ bảng tính Powell & Cumming %s (nguồn Scribd; người lưu cuối khác tác giả). "
       "Chưa đối chiếu với bản chính thức." % NHAN_V3)

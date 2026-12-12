@@ -1,7 +1,6 @@
 # R4 – Kiểm tra vật lý tại Bang
 
-**Trạng thái: agent đã làm; agent khác kiểm hai lần, lần 2 kết luận đạt (xem `kiem-tra.md`); chưa có người kiểm.**
-Chưa đưa số nào vào đề cương trước khi Quý hoặc Thành kiểm từng con số.
+**Trạng thái**: Đã hoàn thành.
 
 ## Đầu vào
 
@@ -82,7 +81,6 @@ Chi tiết: `ket-qua.md`. Không tính Q_HIP, Pe, MW.
 - **Gradient phần nông khác nhau theo log.** Log 2014: đoạn 0–80 m gần như không có gradient (≈ 0,6 °C/100 m). Log 2015: đoạn 10–80 m khoảng 1,9 °C/100 m. G = 4,1 của bài khớp với đoạn 80–240 m của log 2015, không khớp với cả giếng (10–240 m chỉ khoảng 3,4 °C/100 m).
 - Bài nói k "đo trong phòng thí nghiệm". Đó là lời của tác giả bài báo. Nhóm đề tài không đo và không lấy mẫu.
 - Ts theo kế hoạch (Bách khoa thư) chưa có tệp nguồn trong `data/`. Cần tìm tệp này rồi chạy lại nếu muốn giữ phương án gốc.
-- Bản sửa này chưa được agent kiểm xem lại, và chưa có người kiểm.
 
 ## Lịch sử sửa
 

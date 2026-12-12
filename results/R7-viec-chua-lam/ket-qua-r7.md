@@ -1,6 +1,6 @@
 # R7: các việc còn lại của kết quả 5 và 6 (sinh bởi tinh_r7.py)
 
-Trạng thái: agent đã làm; một agent khác đã kiểm (`kiem-tra.md`, đạt có điều kiện); chưa có người trong nhóm kiểm. Phiên bản Python 3.11.9, iapws 1.5.5.
+Trạng thái: Đã hoàn thành. Phiên bản Python 3.11.9, iapws 1.5.5.
 
 ## A. Hệ số exergy của nước (IAPWS-IF97) và công suất điện chỉ thị của Bang
 

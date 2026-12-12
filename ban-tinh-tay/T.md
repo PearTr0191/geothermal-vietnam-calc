@@ -71,7 +71,7 @@ node -e "const cat = 78.44268115942029; const an = 94.72114157623335; const cb =
 ```
 **Kết quả:** `CB% = -9.40061276058986`
 
-→ **CB% ≈ −9,40 %** (ngưỡng 5–15 % → mẫu được giữ, gắn cờ)
+→ **CB% ≈ −9,40 %** (ngưỡng 5–15 % → mẫu được giữ, gắn cờ). Tính tay rút gọn ở trên chỉ gồm Na/Ca/Mg/Cl/HCO3/CO3/SO4; script R3 (`results/R3/tinh2/ket-qua/can-bang-dien-tich.csv`, dòng M13) dùng đầy đủ ion và đương lượng nên cho −7,7664 %. Phân loại không đổi: giữ, gắn cờ.
 
 ---
 
@@ -119,4 +119,4 @@ node -e "const r=[0.816,0.911,0.916,0.949,0.969,0.975,0.975,0.978,0.983,0.988,0.
 | Nhiệt K–Mg | ≈ 132,22 | °C |
 | Khoảng nhiệt độ | [130,58 ; 163,64] | °C |
 | CO₃/HCO₃ trung vị | ≈ 0,991 | — |
-| Số mẫu bị loại (CB>15 %) | M01, M03, M04, M05, M06, M08 | — |
+| Số mẫu bị loại (CB>15 %, theo bảng tính) | 13 mẫu: M01, M03, M04, M05, M07, M08, M09, M10, M12, M17, M18, M19, M22 | — |

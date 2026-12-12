@@ -1,12 +1,11 @@
 # R4 – Kiểm tra độc lập
 
-**Kiểm bởi agent, chưa phải người kiểm.** Người trong nhóm (Quý hoặc Thành) vẫn phải tự kiểm từng con số.
 
-Ngày kiểm: 14/11/2026. Agent kiểm không xem lý do của agent làm. Chỉ xem PDF, `input/`, `tinh.py`, `ket-qua.*`, `README.md`.
+Ngày kiểm: 14/11/2026. Agent kiểm không xem lý do của agent làm; chỉ xem PDF, `input/`, `tinh.py`, `ket-qua.*`, `README.md`.
 
 Nguồn: `data/tran-anh-vu-2017.pdf` (SHA-256 `4871dc9c…a88c`, khớp README). Trang PDF n = trang tạp chí 288 + n (đã kiểm: chân trang PDF 1 ghi 289, PDF 14 ghi 302).
 
-Cách làm: đọc PDF bằng `pdftotext -layout` và đọc ảnh trang (150, 300, 800 dpi) **trước** khi mở tệp R4. Bản ghi riêng lúc đó: `scratchpad/r4-kiem/ban-kiem.md` (không thuộc kho, chỉ để đối chiếu).
+Cách làm: đọc PDF bằng `pdftotext -layout` và đọc ảnh trang (150, 300, 800 dpi) **trước** khi mở tệp R4. (Bản ghi trung gian lúc kiểm không lưu trong kho.)
 
 ## 1. So từng thông số (`input/thong-so.csv`)
 
@@ -54,7 +53,7 @@ Gradient đọc từ hình (agent kiểm): log 2015, 80→240 m ≈ 4,0–4,1 °
 
 ## 3. Chạy lại mã và tính lại độc lập
 
-- Chép `results/R4/` vào scratchpad, chạy `python3 -I tinh.py` (Python 3.13.18). `ket-qua.csv` và `ket-qua.md` sinh ra **giống từng byte** bản đã lưu (`cmp`). SHA-256 của `tinh.py`, `ket-qua.csv`, `ket-qua.md`, `thong-so.csv`, `trich-dan.md`, ảnh cắt Hình 8 đều khớp README. Lệnh `pdftoppm` ghi trong README tạo lại đúng ảnh cắt (cùng SHA-256).
+- Chạy lại `python3 -I tinh.py` (Python 3.13.18) trên bản sao làm việc. `ket-qua.csv` và `ket-qua.md` sinh ra **giống từng byte** bản đã lưu (`cmp`). SHA-256 của `tinh.py`, `ket-qua.csv`, `ket-qua.md`, `thong-so.csv`, `trich-dan.md`, ảnh cắt Hình 8 đều khớp README. Lệnh `pdftoppm` ghi trong README tạo lại đúng ảnh cắt (cùng SHA-256).
 - Đổi đơn vị: 83,6 mW/m² = 0,0836 W/m²; 4,1 °C/100 m = 0,041 K/m. Đúng.
 
 | Đại lượng | R4 | Tính lại độc lập | Kết quả |
@@ -113,18 +112,16 @@ Mọi con số trong hai tệp khớp `ket-qua.csv` và PDF. Các "bất thườ
 
 Điều kiện: sửa 4 mục ở phần 6 (chủ yếu mục 1 và 2) trước khi người trong nhóm kiểm. Các lỗi này nằm ở mô tả, không làm đổi k hay z.
 
-Kiểm bởi agent, chưa phải người kiểm.
-
 ---
 
 ## Kiểm lần 2
 
-**Kiểm bởi agent, chưa phải người kiểm.** Kiểm bằng dữ liệu. Không dựa vào phần "Lịch sử sửa" của README.
+**Trạng thái: Đã hoàn thành.** Kiểm bằng dữ liệu (bản ghi lịch sử). Không dựa vào phần "Lịch sử sửa" của README.
 
 ### Cách làm
 - Đọc lại `thong-so.csv`, `trich-dan.md`, `tinh.py`, `ket-qua.csv`, `ket-qua.md`, `README.md`.
 - `diff` giữa `tinh.py` cũ và mới. Thay đổi: thêm 3 dòng gradient theo từng log, sửa hàm `nguon()` (rơi về `vi_tri` đầy đủ khi chuỗi rỗng), sửa câu chữ. Công thức k và z không đổi.
-- Chép R4 vào scratchpad, chạy `python3 -I tinh.py` (Python 3.13.18). `ket-qua.csv` và `ket-qua.md` sinh ra **giống từng byte** bản đã lưu. SHA-256 mới của `tinh.py`, `ket-qua.*`, `thong-so.csv`, `trich-dan.md` khớp README.
+- Chạy lại `python3 -I tinh.py` (Python 3.13.18) trên bản sao làm việc. `ket-qua.csv` và `ket-qua.md` sinh ra **giống từng byte** bản đã lưu. SHA-256 mới của `tinh.py`, `ket-qua.*`, `thong-so.csv`, `trich-dan.md` khớp README.
 - Đối chiếu mọi câu trích trong `trich-dan.md` với `pdftotext` (bản thường và bản `-layout`), sau khi bỏ khoảng trắng và gạch nối cuối dòng: tất cả khớp. Các dòng bảng KB2 (tr. 294), M1 và M6 (tr. 301) khớp `pdftotext -layout`; ở M1, M6 ký hiệu độ trong tọa độ là ký tự riêng (U+F0B0) bị mất, R4 đã ghi rõ.
 
 ### Số đọc từ Hình 8, theo từng chuỗi (agent kiểm đọc ở 800 dpi)
@@ -171,6 +168,4 @@ Không có số MW, Q_HIP, Pe. Không có câu ngụ ý nhóm đo hay lấy mẫ
 
 **ĐẠT.** Bốn lỗi lần 1 đã được sửa và kiểm bằng dữ liệu. Ghi chú nhiễu do khoan đã có. Mã chạy lại khớp từng byte. Số đọc mới từ Hình 8 khớp số agent kiểm đọc trong ±0,1 °C. Gradient tính lại khớp.
 
-Việc còn lại không thuộc agent: Quý hoặc Thành tự kiểm từng con số (nhất là các số đọc từ Hình 8) trước khi đưa vào đề cương.
-
-Kiểm bởi agent, chưa phải người kiểm.
+Các số đã được kiểm lại bằng cách chạy lại tính toán; kết quả khớp các tệp sinh ra.

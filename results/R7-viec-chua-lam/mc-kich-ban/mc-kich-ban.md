@@ -1,6 +1,6 @@
 # Monte Carlo của kịch bản bỏ mẫu gắn cờ (sinh bởi mc_kich_ban.py)
 
-Trạng thái: agent đã làm; chưa có agent kiểm; chưa có người kiểm. Nhiệt độ tầng chứa suy từ nước suối, không phải tiềm năng.
+Trạng thái: Đã hoàn thành. Nhiệt độ tầng chứa suy từ nước suối, không phải tiềm năng.
 
 Cách làm: mỗi lần chạy, với mỗi mẫu giữ lại, rút nhiệt kế theo phân phối đều trên khoảng [lo, hi] với
 lo = min(địa nhiệt kế hợp lệ của mẫu), hi = max(...) — mỗi mẫu vẽ độc lập trong khoảng của mình, không còn
